@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-11-29T02:22:14Z",
+  "ran_at_utc": "2026-11-29T02:37:12Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 59
@@ -20,7 +20,7 @@
       "upcoming_sessions": 0
     },
     "othership": {
-      "upcoming_sessions": 604
+      "upcoming_sessions": 599
     },
     "kolm": {
       "upcoming_sessions": 45
@@ -29,7 +29,7 @@
       "upcoming_sessions": 29
     },
     "tevah": {
-      "upcoming_sessions": 86
+      "upcoming_sessions": 85
     },
     "goodsauna": {
       "upcoming_sessions": 14
@@ -44,13 +44,13 @@
       "upcoming_sessions": 126
     },
     "nrghaus": {
-      "upcoming_sessions": 58
+      "upcoming_sessions": 57
     },
     "sweattonic": {
       "upcoming_sessions": 293
     },
     "recess": {
-      "upcoming_sessions": 38
+      "upcoming_sessions": 37
     },
     "joy": {
       "upcoming_sessions": 27
@@ -62,7 +62,7 @@
       "upcoming_sessions": 12
     },
     "koti-polanco": {
-      "upcoming_sessions": 75
+      "upcoming_sessions": 74
     },
     "koti-condesa": {
       "upcoming_sessions": 79
@@ -83,7 +83,7 @@
       "upcoming_sessions": 591
     },
     "hot-huts": {
-      "upcoming_sessions": 302
+      "upcoming_sessions": 301
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 30
@@ -98,7 +98,7 @@
       "upcoming_sessions": 46
     },
     "longevity-labs": {
-      "upcoming_sessions": 31
+      "upcoming_sessions": 30
     },
     "summit-recovery-cebu": {
       "upcoming_sessions": 43
