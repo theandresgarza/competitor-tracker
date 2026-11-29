@@ -1,59 +1,59 @@
 {
-  "ran_at_utc": "2026-11-29T19:52:14Z",
+  "ran_at_utc": "2026-11-29T20:07:11Z",
   "studios": {
     "tality-mount-pleasant": {
-      "upcoming_sessions": 51
+      "upcoming_sessions": 50
     },
     "tality-kitsilano": {
-      "upcoming_sessions": 53
+      "upcoming_sessions": 52
     },
     "tality-shipyards": {
-      "upcoming_sessions": 54
+      "upcoming_sessions": 53
     },
     "tality-kelowna": {
-      "upcoming_sessions": 51
+      "upcoming_sessions": 50
     },
     "tality-squamish": {
-      "upcoming_sessions": 53
+      "upcoming_sessions": 52
     },
     "tality-sherwood-park": {
       "upcoming_sessions": 0
     },
     "othership": {
-      "upcoming_sessions": 518
+      "upcoming_sessions": 514
     },
     "kolm": {
-      "upcoming_sessions": 38
+      "upcoming_sessions": 37
     },
     "aetherhaus": {
       "upcoming_sessions": 26
     },
     "tevah": {
-      "upcoming_sessions": 75
+      "upcoming_sessions": 74
     },
     "goodsauna": {
       "upcoming_sessions": 11
     },
     "reviva": {
-      "upcoming_sessions": 35
+      "upcoming_sessions": 34
     },
     "offline": {
-      "upcoming_sessions": 36
+      "upcoming_sessions": 35
     },
     "alter": {
-      "upcoming_sessions": 102
+      "upcoming_sessions": 100
     },
     "nrghaus": {
-      "upcoming_sessions": 48
+      "upcoming_sessions": 47
     },
     "sweattonic": {
-      "upcoming_sessions": 252
+      "upcoming_sessions": 250
     },
     "recess": {
       "upcoming_sessions": 34
     },
     "joy": {
-      "upcoming_sessions": 22
+      "upcoming_sessions": 21
     },
     "sacred-sauna-mood": {
       "upcoming_sessions": 8
@@ -62,10 +62,10 @@
       "upcoming_sessions": 6
     },
     "koti-polanco": {
-      "upcoming_sessions": 67
+      "upcoming_sessions": 66
     },
     "koti-condesa": {
-      "upcoming_sessions": 71
+      "upcoming_sessions": 70
     },
     "koti-lomas": {
       "upcoming_sessions": 0
@@ -80,7 +80,7 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 496
+      "upcoming_sessions": 494
     },
     "hot-huts": {
       "upcoming_sessions": 154
@@ -107,7 +107,7 @@
       "upcoming_sessions": 13
     },
     "madre-medellin": {
-      "upcoming_sessions": 137
+      "upcoming_sessions": 136
     }
   }
 }
