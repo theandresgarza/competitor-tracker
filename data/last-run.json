@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-11-29T01:22:12Z",
+  "ran_at_utc": "2026-11-29T01:37:11Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 60
@@ -20,7 +20,7 @@
       "upcoming_sessions": 0
     },
     "othership": {
-      "upcoming_sessions": 617
+      "upcoming_sessions": 615
     },
     "kolm": {
       "upcoming_sessions": 46
@@ -29,7 +29,7 @@
       "upcoming_sessions": 29
     },
     "tevah": {
-      "upcoming_sessions": 88
+      "upcoming_sessions": 87
     },
     "goodsauna": {
       "upcoming_sessions": 14
@@ -41,10 +41,10 @@
       "upcoming_sessions": 42
     },
     "alter": {
-      "upcoming_sessions": 128
+      "upcoming_sessions": 126
     },
     "nrghaus": {
-      "upcoming_sessions": 60
+      "upcoming_sessions": 59
     },
     "sweattonic": {
       "upcoming_sessions": 293
@@ -65,7 +65,7 @@
       "upcoming_sessions": 76
     },
     "koti-condesa": {
-      "upcoming_sessions": 81
+      "upcoming_sessions": 80
     },
     "koti-lomas": {
       "upcoming_sessions": 0
@@ -101,13 +101,13 @@
       "upcoming_sessions": 31
     },
     "summit-recovery-cebu": {
-      "upcoming_sessions": 44
+      "upcoming_sessions": 43
     },
     "tawhay-siargao": {
       "upcoming_sessions": 15
     },
     "madre-medellin": {
-      "upcoming_sessions": 129
+      "upcoming_sessions": 128
     }
   }
 }
