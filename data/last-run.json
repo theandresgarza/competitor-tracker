@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-11-29T09:07:15Z",
+  "ran_at_utc": "2026-11-29T09:22:13Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 57
@@ -101,7 +101,7 @@
       "upcoming_sessions": 25
     },
     "summit-recovery-cebu": {
-      "upcoming_sessions": 0
+      "error": "HTTP Error 404: Not Found"
     },
     "tawhay-siargao": {
       "upcoming_sessions": 13
