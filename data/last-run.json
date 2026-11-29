@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-11-29T08:07:12Z",
+  "ran_at_utc": "2026-11-29T08:22:14Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 57
@@ -101,7 +101,7 @@
       "upcoming_sessions": 26
     },
     "summit-recovery-cebu": {
-      "error": "[SSL: RECORD_LAYER_FAILURE] record layer failure (_ssl.c:2711)"
+      "upcoming_sessions": 0
     },
     "tawhay-siargao": {
       "upcoming_sessions": 13
