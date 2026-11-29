@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-11-29T07:37:12Z",
+  "ran_at_utc": "2026-11-29T07:52:13Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 57
@@ -83,7 +83,7 @@
       "upcoming_sessions": 591
     },
     "hot-huts": {
-      "upcoming_sessions": 216
+      "upcoming_sessions": 215
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 29
@@ -101,7 +101,7 @@
       "upcoming_sessions": 26
     },
     "summit-recovery-cebu": {
-      "upcoming_sessions": 39
+      "upcoming_sessions": 0
     },
     "tawhay-siargao": {
       "upcoming_sessions": 13
