@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-11-29T08:37:11Z",
+  "ran_at_utc": "2026-11-29T08:52:11Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 57
@@ -74,7 +74,7 @@
       "upcoming_sessions": 80
     },
     "arc-canary-wharf": {
-      "upcoming_sessions": 44
+      "upcoming_sessions": 43
     },
     "kold-bcn": {
       "error": "HTTP Error 400: Bad Request"
@@ -98,7 +98,7 @@
       "upcoming_sessions": 40
     },
     "longevity-labs": {
-      "upcoming_sessions": 26
+      "upcoming_sessions": 25
     },
     "summit-recovery-cebu": {
       "upcoming_sessions": 0
