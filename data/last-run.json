@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-11-29T03:37:12Z",
+  "ran_at_utc": "2026-11-29T03:52:15Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 58
@@ -23,7 +23,7 @@
       "upcoming_sessions": 594
     },
     "kolm": {
-      "upcoming_sessions": 44
+      "upcoming_sessions": 43
     },
     "aetherhaus": {
       "upcoming_sessions": 29
@@ -83,7 +83,7 @@
       "upcoming_sessions": 591
     },
     "hot-huts": {
-      "upcoming_sessions": 286
+      "upcoming_sessions": 280
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 30
@@ -98,7 +98,7 @@
       "upcoming_sessions": 45
     },
     "longevity-labs": {
-      "upcoming_sessions": 30
+      "upcoming_sessions": 29
     },
     "summit-recovery-cebu": {
       "upcoming_sessions": 42
