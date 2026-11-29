@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-11-29T07:52:13Z",
+  "ran_at_utc": "2026-11-29T08:07:12Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 57
@@ -86,22 +86,22 @@
       "upcoming_sessions": 215
     },
     "saunahaus-cape-town": {
-      "upcoming_sessions": 29
+      "upcoming_sessions": 28
     },
     "soma-sauna": {
-      "upcoming_sessions": 26
+      "upcoming_sessions": 25
     },
     "rechill-asok": {
-      "upcoming_sessions": 41
+      "upcoming_sessions": 40
     },
     "rechill-thonglor": {
-      "upcoming_sessions": 41
+      "upcoming_sessions": 40
     },
     "longevity-labs": {
       "upcoming_sessions": 26
     },
     "summit-recovery-cebu": {
-      "upcoming_sessions": 0
+      "error": "[SSL: RECORD_LAYER_FAILURE] record layer failure (_ssl.c:2711)"
     },
     "tawhay-siargao": {
       "upcoming_sessions": 13
