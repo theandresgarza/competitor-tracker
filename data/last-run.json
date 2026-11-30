@@ -1,11 +1,11 @@
 {
-  "ran_at_utc": "2026-11-30T14:52:13Z",
+  "ran_at_utc": "2026-11-30T15:07:13Z",
   "studios": {
     "tality-mount-pleasant": {
-      "upcoming_sessions": 57
+      "upcoming_sessions": 55
     },
     "tality-kitsilano": {
-      "upcoming_sessions": 59
+      "upcoming_sessions": 57
     },
     "tality-shipyards": {
       "upcoming_sessions": 59
@@ -14,16 +14,16 @@
       "upcoming_sessions": 56
     },
     "tality-squamish": {
-      "upcoming_sessions": 58
+      "upcoming_sessions": 57
     },
     "tality-sherwood-park": {
       "upcoming_sessions": 0
     },
     "othership": {
-      "upcoming_sessions": 582
+      "upcoming_sessions": 578
     },
     "kolm": {
-      "upcoming_sessions": 39
+      "upcoming_sessions": 38
     },
     "aetherhaus": {
       "upcoming_sessions": 30
@@ -41,16 +41,16 @@
       "upcoming_sessions": 41
     },
     "alter": {
-      "upcoming_sessions": 108
+      "upcoming_sessions": 106
     },
     "nrghaus": {
       "upcoming_sessions": 48
     },
     "sweattonic": {
-      "upcoming_sessions": 281
+      "upcoming_sessions": 279
     },
     "recess": {
-      "upcoming_sessions": 33
+      "upcoming_sessions": 32
     },
     "joy": {
       "upcoming_sessions": 27
@@ -62,7 +62,7 @@
       "upcoming_sessions": 6
     },
     "koti-polanco": {
-      "upcoming_sessions": 72
+      "upcoming_sessions": 71
     },
     "koti-condesa": {
       "upcoming_sessions": 77
@@ -80,10 +80,10 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 559
+      "upcoming_sessions": 557
     },
     "hot-huts": {
-      "upcoming_sessions": 294
+      "upcoming_sessions": 292
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 24
@@ -107,7 +107,7 @@
       "upcoming_sessions": 11
     },
     "madre-medellin": {
-      "upcoming_sessions": 157
+      "upcoming_sessions": 156
     }
   }
 }
