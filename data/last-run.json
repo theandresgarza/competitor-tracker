@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-01T04:52:14Z",
+  "ran_at_utc": "2026-12-01T05:07:13Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 56
@@ -35,7 +35,7 @@
       "upcoming_sessions": 13
     },
     "reviva": {
-      "upcoming_sessions": 37
+      "upcoming_sessions": 36
     },
     "offline": {
       "upcoming_sessions": 45
@@ -83,7 +83,7 @@
       "upcoming_sessions": 612
     },
     "hot-huts": {
-      "upcoming_sessions": 397
+      "upcoming_sessions": 395
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 32
@@ -92,22 +92,22 @@
       "upcoming_sessions": 30
     },
     "rechill-asok": {
-      "upcoming_sessions": 45
+      "upcoming_sessions": 44
     },
     "rechill-thonglor": {
-      "upcoming_sessions": 45
+      "upcoming_sessions": 44
     },
     "longevity-labs": {
-      "upcoming_sessions": 38
+      "upcoming_sessions": 37
     },
     "summit-recovery-cebu": {
       "error": "HTTP Error 404: Not Found"
     },
     "tawhay-siargao": {
-      "upcoming_sessions": 10
+      "upcoming_sessions": 9
     },
     "madre-medellin": {
-      "upcoming_sessions": 115
+      "upcoming_sessions": 157
     }
   }
 }
