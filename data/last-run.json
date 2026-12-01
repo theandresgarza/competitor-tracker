@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-01T08:37:12Z",
+  "ran_at_utc": "2026-12-01T08:52:18Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 56
@@ -98,7 +98,7 @@
       "upcoming_sessions": 41
     },
     "longevity-labs": {
-      "upcoming_sessions": 35
+      "upcoming_sessions": 34
     },
     "summit-recovery-cebu": {
       "error": "HTTP Error 404: Not Found"
