@@ -1,26 +1,26 @@
 {
-  "ran_at_utc": "2026-12-01T00:52:14Z",
+  "ran_at_utc": "2026-12-01T01:07:14Z",
   "studios": {
     "tality-mount-pleasant": {
-      "upcoming_sessions": 59
+      "upcoming_sessions": 58
     },
     "tality-kitsilano": {
-      "upcoming_sessions": 63
+      "upcoming_sessions": 62
     },
     "tality-shipyards": {
-      "upcoming_sessions": 65
+      "upcoming_sessions": 64
     },
     "tality-kelowna": {
-      "upcoming_sessions": 60
+      "upcoming_sessions": 59
     },
     "tality-squamish": {
-      "upcoming_sessions": 63
+      "upcoming_sessions": 62
     },
     "tality-sherwood-park": {
       "upcoming_sessions": 0
     },
     "othership": {
-      "upcoming_sessions": 680
+      "upcoming_sessions": 676
     },
     "kolm": {
       "upcoming_sessions": 53
@@ -29,7 +29,7 @@
       "upcoming_sessions": 32
     },
     "tevah": {
-      "upcoming_sessions": 87
+      "upcoming_sessions": 86
     },
     "goodsauna": {
       "upcoming_sessions": 13
@@ -38,16 +38,16 @@
       "upcoming_sessions": 40
     },
     "offline": {
-      "upcoming_sessions": 47
+      "upcoming_sessions": 46
     },
     "alter": {
-      "upcoming_sessions": 134
+      "upcoming_sessions": 132
     },
     "nrghaus": {
-      "upcoming_sessions": 55
+      "upcoming_sessions": 54
     },
     "sweattonic": {
-      "upcoming_sessions": 304
+      "upcoming_sessions": 302
     },
     "recess": {
       "upcoming_sessions": 30
@@ -62,7 +62,7 @@
       "upcoming_sessions": 8
     },
     "koti-polanco": {
-      "upcoming_sessions": 80
+      "upcoming_sessions": 79
     },
     "koti-condesa": {
       "upcoming_sessions": 83
@@ -71,7 +71,7 @@
       "upcoming_sessions": 0
     },
     "koti-roma": {
-      "upcoming_sessions": 83
+      "upcoming_sessions": 82
     },
     "arc-canary-wharf": {
       "upcoming_sessions": 43
@@ -92,10 +92,10 @@
       "upcoming_sessions": 30
     },
     "rechill-asok": {
-      "upcoming_sessions": 49
+      "upcoming_sessions": 48
     },
     "rechill-thonglor": {
-      "upcoming_sessions": 49
+      "upcoming_sessions": 48
     },
     "longevity-labs": {
       "upcoming_sessions": 41
@@ -107,7 +107,7 @@
       "upcoming_sessions": 12
     },
     "madre-medellin": {
-      "upcoming_sessions": 120
+      "upcoming_sessions": 119
     }
   }
 }
