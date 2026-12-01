@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-01T12:52:14Z",
+  "ran_at_utc": "2026-12-01T13:07:14Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 56
@@ -38,16 +38,16 @@
       "upcoming_sessions": 36
     },
     "offline": {
-      "upcoming_sessions": 44
+      "upcoming_sessions": 43
     },
     "alter": {
-      "upcoming_sessions": 132
+      "upcoming_sessions": 130
     },
     "nrghaus": {
       "upcoming_sessions": 51
     },
     "sweattonic": {
-      "upcoming_sessions": 290
+      "upcoming_sessions": 288
     },
     "recess": {
       "upcoming_sessions": 29
@@ -62,7 +62,7 @@
       "upcoming_sessions": 8
     },
     "koti-polanco": {
-      "upcoming_sessions": 76
+      "upcoming_sessions": 75
     },
     "koti-condesa": {
       "upcoming_sessions": 80
@@ -80,16 +80,16 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 580
+      "upcoming_sessions": 578
     },
     "hot-huts": {
-      "upcoming_sessions": 390
+      "upcoming_sessions": 388
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 27
     },
     "soma-sauna": {
-      "upcoming_sessions": 27
+      "upcoming_sessions": 26
     },
     "rechill-asok": {
       "upcoming_sessions": 37
@@ -98,7 +98,7 @@
       "upcoming_sessions": 37
     },
     "longevity-labs": {
-      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "upcoming_sessions": 31
     },
     "summit-recovery-cebu": {
       "error": "HTTP Error 404: Not Found"
