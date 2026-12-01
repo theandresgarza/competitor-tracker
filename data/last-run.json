@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-01T06:22:17Z",
+  "ran_at_utc": "2026-12-01T06:37:13Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 56
@@ -83,10 +83,10 @@
       "upcoming_sessions": 612
     },
     "hot-huts": {
-      "upcoming_sessions": 383
+      "upcoming_sessions": 382
     },
     "saunahaus-cape-town": {
-      "upcoming_sessions": 31
+      "upcoming_sessions": 30
     },
     "soma-sauna": {
       "upcoming_sessions": 30
