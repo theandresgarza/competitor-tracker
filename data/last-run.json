@@ -1,113 +1,113 @@
 {
-  "ran_at_utc": "2026-11-30T23:52:13Z",
+  "ran_at_utc": "2026-12-01T00:07:12Z",
   "studios": {
     "tality-mount-pleasant": {
-      "upcoming_sessions": 47
+      "upcoming_sessions": 59
     },
     "tality-kitsilano": {
-      "upcoming_sessions": 49
+      "upcoming_sessions": 63
     },
     "tality-shipyards": {
-      "upcoming_sessions": 50
+      "upcoming_sessions": 65
     },
     "tality-kelowna": {
-      "upcoming_sessions": 47
+      "upcoming_sessions": 60
     },
     "tality-squamish": {
-      "upcoming_sessions": 49
+      "upcoming_sessions": 63
     },
     "tality-sherwood-park": {
       "upcoming_sessions": 0
     },
     "othership": {
-      "upcoming_sessions": 513
+      "upcoming_sessions": 680
     },
     "kolm": {
-      "upcoming_sessions": 35
+      "upcoming_sessions": 54
     },
     "aetherhaus": {
-      "upcoming_sessions": 26
+      "upcoming_sessions": 33
     },
     "tevah": {
-      "upcoming_sessions": 66
+      "upcoming_sessions": 88
     },
     "goodsauna": {
-      "upcoming_sessions": 10
+      "upcoming_sessions": 13
     },
     "reviva": {
-      "upcoming_sessions": 32
-    },
-    "offline": {
-      "upcoming_sessions": 39
-    },
-    "alter": {
-      "upcoming_sessions": 90
-    },
-    "nrghaus": {
       "upcoming_sessions": 40
     },
+    "offline": {
+      "upcoming_sessions": 47
+    },
+    "alter": {
+      "upcoming_sessions": 136
+    },
+    "nrghaus": {
+      "upcoming_sessions": 56
+    },
     "sweattonic": {
-      "upcoming_sessions": 228
+      "upcoming_sessions": 308
     },
     "recess": {
-      "upcoming_sessions": 23
+      "upcoming_sessions": 31
     },
     "joy": {
-      "upcoming_sessions": 22
+      "upcoming_sessions": 29
     },
     "sacred-sauna-mood": {
-      "upcoming_sessions": 11
+      "upcoming_sessions": 14
     },
     "sacred-sauna-slakthuset": {
-      "upcoming_sessions": 5
+      "upcoming_sessions": 8
     },
     "koti-polanco": {
-      "upcoming_sessions": 63
+      "upcoming_sessions": 81
     },
     "koti-condesa": {
-      "upcoming_sessions": 65
+      "upcoming_sessions": 85
     },
     "koti-lomas": {
       "upcoming_sessions": 0
     },
     "koti-roma": {
-      "upcoming_sessions": 64
+      "upcoming_sessions": 84
     },
     "arc-canary-wharf": {
-      "upcoming_sessions": 32
+      "upcoming_sessions": 43
     },
     "kold-bcn": {
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 465
+      "upcoming_sessions": 616
     },
     "hot-huts": {
-      "upcoming_sessions": 288
+      "upcoming_sessions": 423
     },
     "saunahaus-cape-town": {
-      "upcoming_sessions": 21
+      "upcoming_sessions": 33
     },
     "soma-sauna": {
-      "upcoming_sessions": 24
+      "upcoming_sessions": 30
     },
     "rechill-asok": {
-      "upcoming_sessions": 36
+      "upcoming_sessions": 49
     },
     "rechill-thonglor": {
-      "upcoming_sessions": 36
+      "upcoming_sessions": 49
     },
     "longevity-labs": {
-      "upcoming_sessions": 32
+      "upcoming_sessions": 41
     },
     "summit-recovery-cebu": {
       "error": "HTTP Error 404: Not Found"
     },
     "tawhay-siargao": {
-      "upcoming_sessions": 10
+      "upcoming_sessions": 13
     },
     "madre-medellin": {
-      "upcoming_sessions": 124
+      "upcoming_sessions": 123
     }
   }
 }
