@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-02T07:52:14Z",
+  "ran_at_utc": "2026-12-02T08:07:13Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 56
@@ -62,16 +62,16 @@
       "upcoming_sessions": 11
     },
     "koti-polanco": {
-      "upcoming_sessions": 1
+      "upcoming_sessions": 0
     },
     "koti-condesa": {
-      "upcoming_sessions": 12
+      "upcoming_sessions": 0
     },
     "koti-lomas": {
       "upcoming_sessions": 0
     },
     "koti-roma": {
-      "upcoming_sessions": 20
+      "upcoming_sessions": 0
     },
     "arc-canary-wharf": {
       "upcoming_sessions": 40
@@ -92,10 +92,10 @@
       "upcoming_sessions": 34
     },
     "rechill-asok": {
-      "upcoming_sessions": 43
+      "upcoming_sessions": 42
     },
     "rechill-thonglor": {
-      "upcoming_sessions": 43
+      "upcoming_sessions": 42
     },
     "longevity-labs": {
       "upcoming_sessions": 35
