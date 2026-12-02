@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-02T09:22:14Z",
+  "ran_at_utc": "2026-12-02T09:37:15Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 56
@@ -83,7 +83,7 @@
       "upcoming_sessions": 591
     },
     "hot-huts": {
-      "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
+      "upcoming_sessions": 385
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 32
