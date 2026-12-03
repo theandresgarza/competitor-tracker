@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-03T03:07:13Z",
+  "ran_at_utc": "2026-12-03T03:22:15Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 59
@@ -83,7 +83,7 @@
       "upcoming_sessions": 570
     },
     "hot-huts": {
-      "upcoming_sessions": 471
+      "upcoming_sessions": 467
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 41
@@ -98,13 +98,13 @@
       "upcoming_sessions": 47
     },
     "longevity-labs": {
-      "upcoming_sessions": 39
+      "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
     },
     "summit-recovery-cebu": {
       "error": "HTTP Error 404: Not Found"
     },
     "tawhay-siargao": {
-      "upcoming_sessions": 11
+      "error": "The read operation timed out"
     },
     "madre-medellin": {
       "upcoming_sessions": 126
