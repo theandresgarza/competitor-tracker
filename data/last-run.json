@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-03T14:37:15Z",
+  "ran_at_utc": "2026-12-03T14:52:15Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 58
@@ -20,7 +20,7 @@
       "upcoming_sessions": 0
     },
     "othership": {
-      "upcoming_sessions": 634
+      "upcoming_sessions": 630
     },
     "kolm": {
       "upcoming_sessions": 63
@@ -47,7 +47,7 @@
       "upcoming_sessions": 60
     },
     "sweattonic": {
-      "upcoming_sessions": 296
+      "upcoming_sessions": 295
     },
     "recess": {
       "upcoming_sessions": 25
@@ -80,10 +80,10 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 521
+      "upcoming_sessions": 517
     },
     "hot-huts": {
-      "upcoming_sessions": 376
+      "upcoming_sessions": 372
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 33
@@ -104,7 +104,7 @@
       "error": "HTTP Error 404: Not Found"
     },
     "tawhay-siargao": {
-      "error": "<urlopen error _ssl.c:1063: The handshake operation timed out>"
+      "upcoming_sessions": 10
     },
     "madre-medellin": {
       "upcoming_sessions": 168
