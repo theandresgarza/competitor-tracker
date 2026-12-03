@@ -1,26 +1,26 @@
 {
-  "ran_at_utc": "2026-12-03T17:52:18Z",
+  "ran_at_utc": "2026-12-03T18:07:12Z",
   "studios": {
     "tality-mount-pleasant": {
-      "upcoming_sessions": 54
-    },
-    "tality-kitsilano": {
-      "upcoming_sessions": 56
-    },
-    "tality-shipyards": {
-      "upcoming_sessions": 58
-    },
-    "tality-kelowna": {
       "upcoming_sessions": 53
     },
+    "tality-kitsilano": {
+      "upcoming_sessions": 55
+    },
+    "tality-shipyards": {
+      "upcoming_sessions": 57
+    },
+    "tality-kelowna": {
+      "upcoming_sessions": 52
+    },
     "tality-squamish": {
-      "upcoming_sessions": 54
+      "upcoming_sessions": 53
     },
     "tality-sherwood-park": {
       "upcoming_sessions": 0
     },
     "othership": {
-      "upcoming_sessions": 582
+      "upcoming_sessions": 578
     },
     "kolm": {
       "upcoming_sessions": 62
@@ -29,7 +29,7 @@
       "upcoming_sessions": 26
     },
     "tevah": {
-      "upcoming_sessions": 78
+      "upcoming_sessions": 77
     },
     "goodsauna": {
       "upcoming_sessions": 18
@@ -38,7 +38,7 @@
       "upcoming_sessions": 38
     },
     "offline": {
-      "upcoming_sessions": 39
+      "upcoming_sessions": 38
     },
     "alter": {
       "upcoming_sessions": 148
@@ -47,16 +47,16 @@
       "upcoming_sessions": 60
     },
     "sweattonic": {
-      "upcoming_sessions": 278
+      "upcoming_sessions": 276
     },
     "recess": {
       "upcoming_sessions": 25
     },
     "joy": {
-      "upcoming_sessions": 31
+      "upcoming_sessions": 30
     },
     "sacred-sauna-mood": {
-      "upcoming_sessions": 16
+      "upcoming_sessions": 15
     },
     "sacred-sauna-slakthuset": {
       "upcoming_sessions": 14
@@ -80,7 +80,7 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 486
+      "upcoming_sessions": 484
     },
     "hot-huts": {
       "upcoming_sessions": 377
@@ -107,7 +107,7 @@
       "upcoming_sessions": 10
     },
     "madre-medellin": {
-      "upcoming_sessions": 156
+      "upcoming_sessions": 155
     }
   }
 }
