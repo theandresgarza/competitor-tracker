@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-03T19:22:13Z",
+  "ran_at_utc": "2026-12-03T19:37:12Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 52
@@ -20,10 +20,10 @@
       "upcoming_sessions": 0
     },
     "othership": {
-      "upcoming_sessions": 558
+      "upcoming_sessions": 554
     },
     "kolm": {
-      "upcoming_sessions": 61
+      "upcoming_sessions": 60
     },
     "aetherhaus": {
       "upcoming_sessions": 25
@@ -47,13 +47,13 @@
       "upcoming_sessions": 60
     },
     "sweattonic": {
-      "upcoming_sessions": 269
+      "upcoming_sessions": 267
     },
     "recess": {
       "upcoming_sessions": 25
     },
     "joy": {
-      "upcoming_sessions": 30
+      "upcoming_sessions": 29
     },
     "sacred-sauna-mood": {
       "upcoming_sessions": 14
@@ -80,7 +80,7 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 470
+      "upcoming_sessions": 468
     },
     "hot-huts": {
       "upcoming_sessions": 377
@@ -98,7 +98,7 @@
       "upcoming_sessions": 38
     },
     "longevity-labs": {
-      "error": "<urlopen error timed out>"
+      "upcoming_sessions": 32
     },
     "summit-recovery-cebu": {
       "error": "HTTP Error 404: Not Found"
@@ -107,7 +107,7 @@
       "upcoming_sessions": 10
     },
     "madre-medellin": {
-      "upcoming_sessions": 150
+      "upcoming_sessions": 149
     }
   }
 }
