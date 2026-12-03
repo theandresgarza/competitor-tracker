@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-03T01:22:15Z",
+  "ran_at_utc": "2026-12-03T01:37:12Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 60
@@ -20,7 +20,7 @@
       "upcoming_sessions": 0
     },
     "othership": {
-      "upcoming_sessions": 682
+      "upcoming_sessions": 678
     },
     "kolm": {
       "upcoming_sessions": 65
@@ -44,13 +44,13 @@
       "upcoming_sessions": 158
     },
     "nrghaus": {
-      "upcoming_sessions": 63
+      "upcoming_sessions": 62
     },
     "sweattonic": {
       "upcoming_sessions": 319
     },
     "recess": {
-      "upcoming_sessions": 26
+      "upcoming_sessions": 25
     },
     "joy": {
       "upcoming_sessions": 33
@@ -107,7 +107,7 @@
       "upcoming_sessions": 13
     },
     "madre-medellin": {
-      "upcoming_sessions": 129
+      "upcoming_sessions": 128
     }
   }
 }
