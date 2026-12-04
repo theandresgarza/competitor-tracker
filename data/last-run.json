@@ -1,14 +1,14 @@
 {
-  "ran_at_utc": "2026-12-04T01:52:12Z",
+  "ran_at_utc": "2026-12-04T02:07:18Z",
   "studios": {
     "tality-mount-pleasant": {
-      "upcoming_sessions": 61
+      "upcoming_sessions": 60
     },
     "tality-kitsilano": {
-      "upcoming_sessions": 63
+      "upcoming_sessions": 62
     },
     "tality-shipyards": {
-      "upcoming_sessions": 64
+      "upcoming_sessions": 63
     },
     "tality-kelowna": {
       "upcoming_sessions": 59
@@ -20,7 +20,7 @@
       "upcoming_sessions": 0
     },
     "othership": {
-      "upcoming_sessions": 642
+      "upcoming_sessions": 638
     },
     "kolm": {
       "upcoming_sessions": 61
@@ -29,7 +29,7 @@
       "upcoming_sessions": 29
     },
     "tevah": {
-      "upcoming_sessions": 88
+      "upcoming_sessions": 87
     },
     "goodsauna": {
       "upcoming_sessions": 16
@@ -38,13 +38,13 @@
       "upcoming_sessions": 41
     },
     "offline": {
-      "upcoming_sessions": 39
+      "upcoming_sessions": 38
     },
     "alter": {
       "upcoming_sessions": 160
     },
     "nrghaus": {
-      "upcoming_sessions": 66
+      "upcoming_sessions": 65
     },
     "sweattonic": {
       "upcoming_sessions": 319
@@ -83,7 +83,7 @@
       "upcoming_sessions": 570
     },
     "hot-huts": {
-      "upcoming_sessions": 423
+      "upcoming_sessions": 420
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 41
@@ -92,10 +92,10 @@
       "upcoming_sessions": 18
     },
     "rechill-asok": {
-      "upcoming_sessions": 49
+      "upcoming_sessions": 48
     },
     "rechill-thonglor": {
-      "upcoming_sessions": 49
+      "upcoming_sessions": 48
     },
     "longevity-labs": {
       "upcoming_sessions": 30
@@ -104,10 +104,10 @@
       "error": "HTTP Error 404: Not Found"
     },
     "tawhay-siargao": {
-      "upcoming_sessions": 15
+      "upcoming_sessions": 14
     },
     "madre-medellin": {
-      "upcoming_sessions": 127
+      "upcoming_sessions": 126
     }
   }
 }
