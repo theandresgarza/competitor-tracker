@@ -1,35 +1,35 @@
 {
-  "ran_at_utc": "2026-12-04T16:52:15Z",
+  "ran_at_utc": "2026-12-04T17:07:12Z",
   "studios": {
     "tality-mount-pleasant": {
-      "upcoming_sessions": 55
-    },
-    "tality-kitsilano": {
-      "upcoming_sessions": 57
-    },
-    "tality-shipyards": {
-      "upcoming_sessions": 58
-    },
-    "tality-kelowna": {
       "upcoming_sessions": 54
     },
+    "tality-kitsilano": {
+      "upcoming_sessions": 56
+    },
+    "tality-shipyards": {
+      "upcoming_sessions": 57
+    },
+    "tality-kelowna": {
+      "upcoming_sessions": 53
+    },
     "tality-squamish": {
-      "upcoming_sessions": 55
+      "upcoming_sessions": 54
     },
     "tality-sherwood-park": {
       "upcoming_sessions": 0
     },
     "othership": {
-      "upcoming_sessions": 591
+      "upcoming_sessions": 590
     },
     "kolm": {
-      "upcoming_sessions": 55
+      "upcoming_sessions": 54
     },
     "aetherhaus": {
-      "upcoming_sessions": 27
+      "upcoming_sessions": 26
     },
     "tevah": {
-      "upcoming_sessions": 81
+      "upcoming_sessions": 80
     },
     "goodsauna": {
       "upcoming_sessions": 15
@@ -38,22 +38,22 @@
       "upcoming_sessions": 38
     },
     "offline": {
-      "upcoming_sessions": 36
+      "upcoming_sessions": 35
     },
     "alter": {
-      "upcoming_sessions": 144
+      "upcoming_sessions": 142
     },
     "nrghaus": {
-      "upcoming_sessions": 64
+      "upcoming_sessions": 63
     },
     "sweattonic": {
-      "upcoming_sessions": 285
+      "upcoming_sessions": 283
     },
     "recess": {
-      "upcoming_sessions": 29
+      "upcoming_sessions": 28
     },
     "joy": {
-      "upcoming_sessions": 29
+      "upcoming_sessions": 28
     },
     "sacred-sauna-mood": {
       "upcoming_sessions": 14
@@ -80,7 +80,7 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 496
+      "upcoming_sessions": 494
     },
     "hot-huts": {
       "upcoming_sessions": 276
@@ -89,7 +89,7 @@
       "upcoming_sessions": 30
     },
     "soma-sauna": {
-      "upcoming_sessions": 13
+      "upcoming_sessions": 12
     },
     "rechill-asok": {
       "upcoming_sessions": 37
@@ -107,7 +107,7 @@
       "upcoming_sessions": 13
     },
     "madre-medellin": {
-      "upcoming_sessions": 151
+      "upcoming_sessions": 150
     }
   }
 }
