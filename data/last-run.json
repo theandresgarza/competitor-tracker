@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-04T07:22:14Z",
+  "ran_at_utc": "2026-12-04T07:37:11Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 58
@@ -98,7 +98,7 @@
       "upcoming_sessions": 43
     },
     "longevity-labs": {
-      "upcoming_sessions": 26
+      "error": "<urlopen error timed out>"
     },
     "summit-recovery-cebu": {
       "error": "HTTP Error 404: Not Found"
