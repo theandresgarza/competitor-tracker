@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-05T00:07:12Z",
+  "ran_at_utc": "2026-12-05T00:10:49Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 63
@@ -80,7 +80,7 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 574
+      "upcoming_sessions": 572
     },
     "hot-huts": {
       "upcoming_sessions": 356
@@ -98,7 +98,7 @@
       "upcoming_sessions": 49
     },
     "longevity-labs": {
-      "error": "<urlopen error timed out>"
+      "upcoming_sessions": 32
     },
     "summit-recovery-cebu": {
       "error": "HTTP Error 404: Not Found"
