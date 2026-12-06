@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-06T12:52:16Z",
+  "ran_at_utc": "2026-12-06T13:07:17Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 58
@@ -20,7 +20,7 @@
       "upcoming_sessions": 0
     },
     "othership": {
-      "upcoming_sessions": 591
+      "upcoming_sessions": 587
     },
     "kolm": {
       "upcoming_sessions": 46
@@ -41,13 +41,13 @@
       "upcoming_sessions": 41
     },
     "alter": {
-      "upcoming_sessions": 126
+      "upcoming_sessions": 124
     },
     "nrghaus": {
       "upcoming_sessions": 56
     },
     "sweattonic": {
-      "upcoming_sessions": 283
+      "upcoming_sessions": 281
     },
     "recess": {
       "upcoming_sessions": 33
@@ -56,7 +56,7 @@
       "upcoming_sessions": 27
     },
     "sacred-sauna-mood": {
-      "upcoming_sessions": 12
+      "upcoming_sessions": 11
     },
     "sacred-sauna-slakthuset": {
       "upcoming_sessions": 8
@@ -80,10 +80,10 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 570
+      "upcoming_sessions": 568
     },
     "hot-huts": {
-      "upcoming_sessions": 242
+      "upcoming_sessions": 236
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 36
@@ -98,7 +98,7 @@
       "upcoming_sessions": 36
     },
     "longevity-labs": {
-      "error": "<urlopen error [Errno 104] Connection reset by peer>"
+      "upcoming_sessions": 22
     },
     "summit-recovery-cebu": {
       "error": "HTTP Error 404: Not Found"
