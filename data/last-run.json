@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-06T12:37:11Z",
+  "ran_at_utc": "2026-12-06T12:52:16Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 58
@@ -20,7 +20,7 @@
       "upcoming_sessions": 0
     },
     "othership": {
-      "upcoming_sessions": 593
+      "upcoming_sessions": 591
     },
     "kolm": {
       "upcoming_sessions": 46
@@ -74,16 +74,16 @@
       "upcoming_sessions": 0
     },
     "arc-canary-wharf": {
-      "upcoming_sessions": 41
+      "upcoming_sessions": 40
     },
     "kold-bcn": {
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 573
+      "upcoming_sessions": 570
     },
     "hot-huts": {
-      "upcoming_sessions": 248
+      "upcoming_sessions": 242
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 36
@@ -98,7 +98,7 @@
       "upcoming_sessions": 36
     },
     "longevity-labs": {
-      "upcoming_sessions": 22
+      "error": "<urlopen error [Errno 104] Connection reset by peer>"
     },
     "summit-recovery-cebu": {
       "error": "HTTP Error 404: Not Found"
