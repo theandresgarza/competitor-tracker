@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-07T00:07:16Z",
+  "ran_at_utc": "2026-12-07T00:22:13Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 60
@@ -47,7 +47,7 @@
       "upcoming_sessions": 51
     },
     "sweattonic": {
-      "upcoming_sessions": 301
+      "upcoming_sessions": 300
     },
     "recess": {
       "upcoming_sessions": 36
@@ -107,7 +107,7 @@
       "upcoming_sessions": 16
     },
     "madre-medellin": {
-      "upcoming_sessions": 125
+      "upcoming_sessions": 124
     }
   }
 }
