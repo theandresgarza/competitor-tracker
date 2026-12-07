@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-07T23:37:18Z",
+  "ran_at_utc": "2026-12-07T23:52:17Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 46
@@ -20,7 +20,7 @@
       "upcoming_sessions": 0
     },
     "othership": {
-      "upcoming_sessions": 511
+      "upcoming_sessions": 507
     },
     "kolm": {
       "upcoming_sessions": 38
@@ -47,7 +47,7 @@
       "upcoming_sessions": 40
     },
     "sweattonic": {
-      "upcoming_sessions": 219
+      "upcoming_sessions": 218
     },
     "recess": {
       "upcoming_sessions": 28
@@ -80,7 +80,7 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 468
+      "upcoming_sessions": 465
     },
     "hot-huts": {
       "upcoming_sessions": 295
@@ -98,7 +98,7 @@
       "upcoming_sessions": 36
     },
     "longevity-labs": {
-      "upcoming_sessions": 32
+      "upcoming_sessions": 30
     },
     "summit-recovery-cebu": {
       "error": "HTTP Error 404: Not Found"
