@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-07T12:37:11Z",
+  "ran_at_utc": "2026-12-07T12:52:13Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 56
@@ -20,7 +20,7 @@
       "upcoming_sessions": 0
     },
     "othership": {
-      "upcoming_sessions": 619
+      "upcoming_sessions": 615
     },
     "kolm": {
       "upcoming_sessions": 44
@@ -47,7 +47,7 @@
       "upcoming_sessions": 48
     },
     "sweattonic": {
-      "upcoming_sessions": 284
+      "upcoming_sessions": 283
     },
     "recess": {
       "upcoming_sessions": 34
@@ -80,10 +80,10 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 584
+      "upcoming_sessions": 580
     },
     "hot-huts": {
-      "upcoming_sessions": 272
+      "upcoming_sessions": 270
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 36
@@ -98,7 +98,7 @@
       "upcoming_sessions": 36
     },
     "longevity-labs": {
-      "upcoming_sessions": 32
+      "error": "<urlopen error [Errno 104] Connection reset by peer>"
     },
     "summit-recovery-cebu": {
       "error": "HTTP Error 404: Not Found"
