@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-08T01:07:13Z",
+  "ran_at_utc": "2026-12-08T01:22:18Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 59
@@ -20,7 +20,7 @@
       "upcoming_sessions": 0
     },
     "othership": {
-      "upcoming_sessions": 679
+      "upcoming_sessions": 675
     },
     "kolm": {
       "upcoming_sessions": 53
@@ -35,7 +35,7 @@
       "upcoming_sessions": 12
     },
     "reviva": {
-      "upcoming_sessions": 40
+      "upcoming_sessions": 39
     },
     "offline": {
       "upcoming_sessions": 44
@@ -98,7 +98,7 @@
       "upcoming_sessions": 48
     },
     "longevity-labs": {
-      "upcoming_sessions": 39
+      "upcoming_sessions": 38
     },
     "summit-recovery-cebu": {
       "error": "HTTP Error 404: Not Found"
