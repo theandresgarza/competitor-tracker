@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-08T00:37:12Z",
+  "ran_at_utc": "2026-12-08T00:52:14Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 60
@@ -23,7 +23,7 @@
       "upcoming_sessions": 683
     },
     "kolm": {
-      "upcoming_sessions": 54
+      "upcoming_sessions": 53
     },
     "aetherhaus": {
       "upcoming_sessions": 32
@@ -47,7 +47,7 @@
       "upcoming_sessions": 55
     },
     "sweattonic": {
-      "upcoming_sessions": 277
+      "upcoming_sessions": 276
     },
     "recess": {
       "upcoming_sessions": 35
