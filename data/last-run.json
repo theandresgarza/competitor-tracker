@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-10T14:07:14Z",
+  "ran_at_utc": "2026-12-10T14:22:18Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 58
@@ -20,7 +20,7 @@
       "upcoming_sessions": 0
     },
     "othership": {
-      "upcoming_sessions": 641
+      "upcoming_sessions": 637
     },
     "kolm": {
       "upcoming_sessions": 60
@@ -41,13 +41,13 @@
       "upcoming_sessions": 40
     },
     "alter": {
-      "upcoming_sessions": 150
+      "upcoming_sessions": 152
     },
     "nrghaus": {
       "upcoming_sessions": 63
     },
     "sweattonic": {
-      "upcoming_sessions": 281
+      "upcoming_sessions": 280
     },
     "recess": {
       "upcoming_sessions": 31
@@ -59,7 +59,7 @@
       "upcoming_sessions": 17
     },
     "sacred-sauna-slakthuset": {
-      "upcoming_sessions": 15
+      "upcoming_sessions": 14
     },
     "koti-polanco": {
       "upcoming_sessions": 0
@@ -74,16 +74,16 @@
       "upcoming_sessions": 0
     },
     "arc-canary-wharf": {
-      "upcoming_sessions": 36
+      "upcoming_sessions": 35
     },
     "kold-bcn": {
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 526
+      "upcoming_sessions": 522
     },
     "hot-huts": {
-      "upcoming_sessions": 370
+      "error": "<urlopen error [Errno 101] Network is unreachable>"
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 36
