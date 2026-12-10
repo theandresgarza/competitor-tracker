@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-10T14:22:18Z",
+  "ran_at_utc": "2026-12-10T14:37:14Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 58
@@ -20,10 +20,10 @@
       "upcoming_sessions": 0
     },
     "othership": {
-      "upcoming_sessions": 637
+      "upcoming_sessions": 633
     },
     "kolm": {
-      "upcoming_sessions": 60
+      "upcoming_sessions": 59
     },
     "aetherhaus": {
       "upcoming_sessions": 29
@@ -41,13 +41,13 @@
       "upcoming_sessions": 40
     },
     "alter": {
-      "upcoming_sessions": 152
+      "upcoming_sessions": 150
     },
     "nrghaus": {
       "upcoming_sessions": 63
     },
     "sweattonic": {
-      "upcoming_sessions": 280
+      "upcoming_sessions": 278
     },
     "recess": {
       "upcoming_sessions": 31
@@ -80,10 +80,10 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 522
+      "upcoming_sessions": 521
     },
     "hot-huts": {
-      "error": "<urlopen error [Errno 101] Network is unreachable>"
+      "upcoming_sessions": 366
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 36
