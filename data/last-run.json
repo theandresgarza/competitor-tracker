@@ -1,26 +1,26 @@
 {
-  "ran_at_utc": "2026-12-10T00:52:14Z",
+  "ran_at_utc": "2026-12-10T01:07:13Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 60
     },
     "tality-kitsilano": {
-      "upcoming_sessions": 64
+      "upcoming_sessions": 63
     },
     "tality-shipyards": {
-      "upcoming_sessions": 65
+      "upcoming_sessions": 64
     },
     "tality-kelowna": {
-      "upcoming_sessions": 60
+      "upcoming_sessions": 59
     },
     "tality-squamish": {
-      "upcoming_sessions": 62
+      "upcoming_sessions": 61
     },
     "tality-sherwood-park": {
       "upcoming_sessions": 0
     },
     "othership": {
-      "upcoming_sessions": 681
+      "upcoming_sessions": 678
     },
     "kolm": {
       "upcoming_sessions": 65
@@ -29,25 +29,25 @@
       "upcoming_sessions": 31
     },
     "tevah": {
-      "upcoming_sessions": 91
+      "upcoming_sessions": 90
     },
     "goodsauna": {
-      "upcoming_sessions": 20
+      "upcoming_sessions": 19
     },
     "reviva": {
       "upcoming_sessions": 39
     },
     "offline": {
-      "upcoming_sessions": 45
+      "upcoming_sessions": 44
     },
     "alter": {
-      "upcoming_sessions": 157
+      "upcoming_sessions": 156
     },
     "nrghaus": {
-      "upcoming_sessions": 67
+      "upcoming_sessions": 66
     },
     "sweattonic": {
-      "upcoming_sessions": 303
+      "upcoming_sessions": 301
     },
     "recess": {
       "upcoming_sessions": 32
@@ -92,10 +92,10 @@
       "upcoming_sessions": 40
     },
     "rechill-asok": {
-      "upcoming_sessions": 50
+      "upcoming_sessions": 49
     },
     "rechill-thonglor": {
-      "upcoming_sessions": 50
+      "upcoming_sessions": 49
     },
     "longevity-labs": {
       "upcoming_sessions": 38
@@ -107,7 +107,7 @@
       "upcoming_sessions": 11
     },
     "madre-medellin": {
-      "upcoming_sessions": 131
+      "upcoming_sessions": 130
     }
   }
 }
