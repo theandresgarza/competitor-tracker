@@ -1,26 +1,26 @@
 {
-  "ran_at_utc": "2026-12-10T15:52:16Z",
+  "ran_at_utc": "2026-12-10T16:07:14Z",
   "studios": {
     "tality-mount-pleasant": {
-      "upcoming_sessions": 56
+      "upcoming_sessions": 55
     },
     "tality-kitsilano": {
-      "upcoming_sessions": 58
+      "upcoming_sessions": 57
     },
     "tality-shipyards": {
-      "upcoming_sessions": 61
+      "upcoming_sessions": 59
     },
     "tality-kelowna": {
-      "upcoming_sessions": 56
+      "upcoming_sessions": 54
     },
     "tality-squamish": {
-      "upcoming_sessions": 57
+      "upcoming_sessions": 56
     },
     "tality-sherwood-park": {
       "upcoming_sessions": 0
     },
     "othership": {
-      "upcoming_sessions": 613
+      "upcoming_sessions": 609
     },
     "kolm": {
       "upcoming_sessions": 58
@@ -38,7 +38,7 @@
       "upcoming_sessions": 38
     },
     "offline": {
-      "upcoming_sessions": 39
+      "upcoming_sessions": 38
     },
     "alter": {
       "upcoming_sessions": 148
@@ -47,7 +47,7 @@
       "upcoming_sessions": 63
     },
     "sweattonic": {
-      "upcoming_sessions": 271
+      "upcoming_sessions": 270
     },
     "recess": {
       "upcoming_sessions": 30
@@ -56,7 +56,7 @@
       "upcoming_sessions": 28
     },
     "sacred-sauna-mood": {
-      "upcoming_sessions": 17
+      "upcoming_sessions": 16
     },
     "sacred-sauna-slakthuset": {
       "upcoming_sessions": 16
@@ -80,22 +80,22 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 507
+      "upcoming_sessions": 505
     },
     "hot-huts": {
-      "upcoming_sessions": 361
+      "error": "HTTP Error 409: Conflict"
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 35
     },
     "soma-sauna": {
-      "upcoming_sessions": 34
+      "upcoming_sessions": 33
     },
     "rechill-asok": {
-      "error": "HTTP Error 502: Bad Gateway"
+      "upcoming_sessions": 38
     },
     "rechill-thonglor": {
-      "error": "HTTP Error 502: Bad Gateway"
+      "upcoming_sessions": 38
     },
     "longevity-labs": {
       "upcoming_sessions": 24
@@ -107,7 +107,7 @@
       "upcoming_sessions": 8
     },
     "madre-medellin": {
-      "upcoming_sessions": 164
+      "upcoming_sessions": 163
     }
   }
 }
