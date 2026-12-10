@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-10T01:37:12Z",
+  "ran_at_utc": "2026-12-10T01:52:14Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 60
@@ -20,7 +20,7 @@
       "upcoming_sessions": 0
     },
     "othership": {
-      "upcoming_sessions": 672
+      "upcoming_sessions": 669
     },
     "kolm": {
       "upcoming_sessions": 65
@@ -107,7 +107,7 @@
       "upcoming_sessions": 11
     },
     "madre-medellin": {
-      "upcoming_sessions": 128
+      "upcoming_sessions": 127
     }
   }
 }
