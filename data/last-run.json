@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-10T00:07:21Z",
+  "ran_at_utc": "2026-12-10T00:22:14Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 61
@@ -53,7 +53,7 @@
       "upcoming_sessions": 33
     },
     "joy": {
-      "upcoming_sessions": 30
+      "upcoming_sessions": 29
     },
     "sacred-sauna-mood": {
       "upcoming_sessions": 18
@@ -80,7 +80,7 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 574
+      "upcoming_sessions": 571
     },
     "hot-huts": {
       "upcoming_sessions": 468
@@ -98,7 +98,7 @@
       "upcoming_sessions": 50
     },
     "longevity-labs": {
-      "upcoming_sessions": 40
+      "upcoming_sessions": 38
     },
     "summit-recovery-cebu": {
       "error": "HTTP Error 404: Not Found"
@@ -107,7 +107,7 @@
       "upcoming_sessions": 12
     },
     "madre-medellin": {
-      "upcoming_sessions": 134
+      "upcoming_sessions": 133
     }
   }
 }
