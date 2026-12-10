@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-10T15:37:13Z",
+  "ran_at_utc": "2026-12-10T15:52:16Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 56
@@ -20,7 +20,7 @@
       "upcoming_sessions": 0
     },
     "othership": {
-      "upcoming_sessions": 617
+      "upcoming_sessions": 613
     },
     "kolm": {
       "upcoming_sessions": 58
@@ -47,7 +47,7 @@
       "upcoming_sessions": 63
     },
     "sweattonic": {
-      "upcoming_sessions": 272
+      "upcoming_sessions": 271
     },
     "recess": {
       "upcoming_sessions": 30
@@ -74,13 +74,13 @@
       "upcoming_sessions": 0
     },
     "arc-canary-wharf": {
-      "upcoming_sessions": 35
+      "upcoming_sessions": 34
     },
     "kold-bcn": {
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 510
+      "upcoming_sessions": 507
     },
     "hot-huts": {
       "upcoming_sessions": 361
@@ -92,10 +92,10 @@
       "upcoming_sessions": 34
     },
     "rechill-asok": {
-      "upcoming_sessions": 38
+      "error": "HTTP Error 502: Bad Gateway"
     },
     "rechill-thonglor": {
-      "upcoming_sessions": 38
+      "error": "HTTP Error 502: Bad Gateway"
     },
     "longevity-labs": {
       "upcoming_sessions": 24
@@ -107,7 +107,7 @@
       "upcoming_sessions": 8
     },
     "madre-medellin": {
-      "upcoming_sessions": 165
+      "upcoming_sessions": 164
     }
   }
 }
