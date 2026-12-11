@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-11T08:22:14Z",
+  "ran_at_utc": "2026-12-11T08:37:12Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 60
@@ -104,7 +104,7 @@
       "error": "HTTP Error 404: Not Found"
     },
     "tawhay-siargao": {
-      "upcoming_sessions": 12
+      "upcoming_sessions": 11
     },
     "madre-medellin": {
       "upcoming_sessions": 168
