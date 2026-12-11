@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-11T16:22:15Z",
+  "ran_at_utc": "2026-12-11T16:37:12Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 57
@@ -29,7 +29,7 @@
       "upcoming_sessions": 28
     },
     "tevah": {
-      "upcoming_sessions": 84
+      "upcoming_sessions": 83
     },
     "goodsauna": {
       "upcoming_sessions": 15
@@ -41,13 +41,13 @@
       "upcoming_sessions": 34
     },
     "alter": {
-      "upcoming_sessions": 144
+      "upcoming_sessions": 142
     },
     "nrghaus": {
       "upcoming_sessions": 67
     },
     "sweattonic": {
-      "upcoming_sessions": 269
+      "upcoming_sessions": 268
     },
     "recess": {
       "upcoming_sessions": 30
@@ -56,10 +56,10 @@
       "upcoming_sessions": 25
     },
     "sacred-sauna-mood": {
-      "upcoming_sessions": 10
+      "upcoming_sessions": 9
     },
     "sacred-sauna-slakthuset": {
-      "upcoming_sessions": 17
+      "upcoming_sessions": 16
     },
     "koti-polanco": {
       "upcoming_sessions": 0
@@ -80,13 +80,13 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 501
+      "upcoming_sessions": 500
     },
     "hot-huts": {
       "upcoming_sessions": 270
     },
     "saunahaus-cape-town": {
-      "upcoming_sessions": 31
+      "upcoming_sessions": 30
     },
     "soma-sauna": {
       "upcoming_sessions": 25
@@ -107,7 +107,7 @@
       "upcoming_sessions": 10
     },
     "madre-medellin": {
-      "upcoming_sessions": 162
+      "upcoming_sessions": 161
     }
   }
 }
