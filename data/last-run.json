@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-12T02:22:12Z",
+  "ran_at_utc": "2026-12-12T02:36:58Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 62
@@ -20,22 +20,22 @@
       "upcoming_sessions": 0
     },
     "othership": {
-      "upcoming_sessions": 602
+      "upcoming_sessions": 598
     },
     "kolm": {
       "upcoming_sessions": 47
     },
     "aetherhaus": {
-      "upcoming_sessions": 31
+      "upcoming_sessions": 30
     },
     "tevah": {
-      "upcoming_sessions": 81
+      "upcoming_sessions": 80
     },
     "goodsauna": {
       "upcoming_sessions": 16
     },
     "reviva": {
-      "upcoming_sessions": 32
+      "upcoming_sessions": 31
     },
     "offline": {
       "upcoming_sessions": 41
@@ -44,7 +44,7 @@
       "upcoming_sessions": 137
     },
     "nrghaus": {
-      "upcoming_sessions": 62
+      "upcoming_sessions": 61
     },
     "sweattonic": {
       "upcoming_sessions": 313
@@ -83,7 +83,7 @@
       "upcoming_sessions": 570
     },
     "hot-huts": {
-      "upcoming_sessions": 320
+      "upcoming_sessions": 319
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 40
@@ -98,7 +98,7 @@
       "upcoming_sessions": 47
     },
     "longevity-labs": {
-      "upcoming_sessions": 24
+      "upcoming_sessions": 23
     },
     "summit-recovery-cebu": {
       "error": "HTTP Error 404: Not Found"
