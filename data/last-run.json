@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-12T03:37:18Z",
+  "ran_at_utc": "2026-12-12T03:52:14Z",
   "studios": {
     "tality-mount-pleasant": {
       "error": "HTTP Error 503: Service Unavailable"
@@ -35,7 +35,7 @@
       "error": "HTTP Error 503: Service Unavailable"
     },
     "reviva": {
-      "upcoming_sessions": 31
+      "upcoming_sessions": 30
     },
     "offline": {
       "error": "HTTP Error 503: Service Unavailable"
@@ -83,7 +83,7 @@
       "upcoming_sessions": 570
     },
     "hot-huts": {
-      "upcoming_sessions": 306
+      "upcoming_sessions": 301
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 40
@@ -98,7 +98,7 @@
       "upcoming_sessions": 46
     },
     "longevity-labs": {
-      "upcoming_sessions": 23
+      "upcoming_sessions": 22
     },
     "summit-recovery-cebu": {
       "error": "HTTP Error 404: Not Found"
