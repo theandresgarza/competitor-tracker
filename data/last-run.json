@@ -1,56 +1,56 @@
 {
-  "ran_at_utc": "2026-12-12T02:52:18Z",
+  "ran_at_utc": "2026-12-12T03:07:12Z",
   "studios": {
     "tality-mount-pleasant": {
-      "upcoming_sessions": 62
+      "error": "HTTP Error 503: Service Unavailable"
     },
     "tality-kitsilano": {
-      "upcoming_sessions": 61
+      "error": "HTTP Error 503: Service Unavailable"
     },
     "tality-shipyards": {
-      "upcoming_sessions": 65
+      "error": "HTTP Error 503: Service Unavailable"
     },
     "tality-kelowna": {
-      "upcoming_sessions": 58
+      "error": "HTTP Error 503: Service Unavailable"
     },
     "tality-squamish": {
-      "upcoming_sessions": 61
+      "error": "HTTP Error 503: Service Unavailable"
     },
     "tality-sherwood-park": {
-      "upcoming_sessions": 0
+      "error": "HTTP Error 503: Service Unavailable"
     },
     "othership": {
-      "upcoming_sessions": 594
+      "error": "HTTP Error 503: Service Unavailable"
     },
     "kolm": {
-      "upcoming_sessions": 47
+      "error": "HTTP Error 503: Service Unavailable"
     },
     "aetherhaus": {
       "upcoming_sessions": 30
     },
     "tevah": {
-      "upcoming_sessions": 80
+      "error": "HTTP Error 503: Service Unavailable"
     },
     "goodsauna": {
-      "upcoming_sessions": 16
+      "error": "HTTP Error 503: Service Unavailable"
     },
     "reviva": {
       "upcoming_sessions": 31
     },
     "offline": {
-      "upcoming_sessions": 41
+      "error": "HTTP Error 503: Service Unavailable"
     },
     "alter": {
-      "upcoming_sessions": 137
+      "error": "HTTP Error 503: Service Unavailable"
     },
     "nrghaus": {
-      "upcoming_sessions": 61
+      "error": "HTTP Error 503: Service Unavailable"
     },
     "sweattonic": {
       "upcoming_sessions": 313
     },
     "recess": {
-      "upcoming_sessions": 32
+      "error": "HTTP Error 503: Service Unavailable"
     },
     "joy": {
       "upcoming_sessions": 25
@@ -62,19 +62,19 @@
       "upcoming_sessions": 17
     },
     "koti-polanco": {
-      "upcoming_sessions": 0
+      "error": "HTTP Error 503: Service Unavailable"
     },
     "koti-condesa": {
-      "upcoming_sessions": 0
+      "error": "HTTP Error 503: Service Unavailable"
     },
     "koti-lomas": {
-      "upcoming_sessions": 0
+      "error": "HTTP Error 503: Service Unavailable"
     },
     "koti-roma": {
-      "upcoming_sessions": 0
+      "error": "HTTP Error 503: Service Unavailable"
     },
     "arc-canary-wharf": {
-      "upcoming_sessions": 42
+      "error": "HTTP Error 503: Service Unavailable"
     },
     "kold-bcn": {
       "error": "HTTP Error 400: Bad Request"
@@ -83,7 +83,7 @@
       "upcoming_sessions": 570
     },
     "hot-huts": {
-      "upcoming_sessions": 316
+      "upcoming_sessions": 312
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 40
@@ -92,10 +92,10 @@
       "upcoming_sessions": 32
     },
     "rechill-asok": {
-      "upcoming_sessions": 47
+      "upcoming_sessions": 46
     },
     "rechill-thonglor": {
-      "upcoming_sessions": 47
+      "upcoming_sessions": 46
     },
     "longevity-labs": {
       "upcoming_sessions": 23
