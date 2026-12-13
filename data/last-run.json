@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-13T10:52:17Z",
+  "ran_at_utc": "2026-12-13T11:07:12Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 56
@@ -56,10 +56,10 @@
       "upcoming_sessions": 26
     },
     "sacred-sauna-mood": {
-      "upcoming_sessions": 9
+      "upcoming_sessions": 8
     },
     "sacred-sauna-slakthuset": {
-      "upcoming_sessions": 10
+      "upcoming_sessions": 9
     },
     "koti-polanco": {
       "upcoming_sessions": 0
@@ -80,7 +80,7 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 591
+      "upcoming_sessions": 589
     },
     "hot-huts": {
       "upcoming_sessions": 243
@@ -89,13 +89,13 @@
       "upcoming_sessions": 38
     },
     "soma-sauna": {
-      "upcoming_sessions": 23
+      "upcoming_sessions": 22
     },
     "rechill-asok": {
-      "upcoming_sessions": 36
+      "upcoming_sessions": 35
     },
     "rechill-thonglor": {
-      "upcoming_sessions": 36
+      "upcoming_sessions": 35
     },
     "longevity-labs": {
       "upcoming_sessions": 22
