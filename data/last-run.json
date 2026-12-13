@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-13T02:07:13Z",
+  "ran_at_utc": "2026-12-13T02:22:14Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 58
@@ -20,7 +20,7 @@
       "upcoming_sessions": 0
     },
     "othership": {
-      "upcoming_sessions": 595
+      "upcoming_sessions": 590
     },
     "kolm": {
       "upcoming_sessions": 49
@@ -35,7 +35,7 @@
       "upcoming_sessions": 13
     },
     "reviva": {
-      "upcoming_sessions": 31
+      "upcoming_sessions": 30
     },
     "offline": {
       "upcoming_sessions": 41
@@ -83,7 +83,7 @@
       "upcoming_sessions": 591
     },
     "hot-huts": {
-      "upcoming_sessions": 323
+      "upcoming_sessions": 321
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 42
