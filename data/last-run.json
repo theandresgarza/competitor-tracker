@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-13T05:52:12Z",
+  "ran_at_utc": "2026-12-13T06:07:12Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 56
@@ -83,19 +83,19 @@
       "upcoming_sessions": 591
     },
     "hot-huts": {
-      "upcoming_sessions": 263
+      "upcoming_sessions": 258
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 42
     },
     "soma-sauna": {
-      "upcoming_sessions": 28
+      "upcoming_sessions": 27
     },
     "rechill-asok": {
-      "upcoming_sessions": 41
+      "upcoming_sessions": 40
     },
     "rechill-thonglor": {
-      "upcoming_sessions": 41
+      "upcoming_sessions": 40
     },
     "longevity-labs": {
       "upcoming_sessions": 25
@@ -104,7 +104,7 @@
       "error": "HTTP Error 404: Not Found"
     },
     "tawhay-siargao": {
-      "upcoming_sessions": 12
+      "upcoming_sessions": 11
     },
     "madre-medellin": {
       "upcoming_sessions": 168
