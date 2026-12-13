@@ -1,20 +1,20 @@
 {
-  "ran_at_utc": "2026-12-13T15:52:14Z",
+  "ran_at_utc": "2026-12-13T16:07:17Z",
   "studios": {
     "tality-mount-pleasant": {
-      "upcoming_sessions": 54
+      "upcoming_sessions": 53
     },
     "tality-kitsilano": {
-      "upcoming_sessions": 57
-    },
-    "tality-shipyards": {
-      "upcoming_sessions": 58
-    },
-    "tality-kelowna": {
       "upcoming_sessions": 56
     },
-    "tality-squamish": {
+    "tality-shipyards": {
       "upcoming_sessions": 57
+    },
+    "tality-kelowna": {
+      "upcoming_sessions": 54
+    },
+    "tality-squamish": {
+      "upcoming_sessions": 56
     },
     "tality-sherwood-park": {
       "upcoming_sessions": 0
@@ -23,7 +23,7 @@
       "upcoming_sessions": 556
     },
     "kolm": {
-      "upcoming_sessions": 46
+      "upcoming_sessions": 45
     },
     "aetherhaus": {
       "upcoming_sessions": 28
@@ -38,16 +38,16 @@
       "upcoming_sessions": 28
     },
     "offline": {
-      "upcoming_sessions": 40
+      "upcoming_sessions": 39
     },
     "alter": {
-      "upcoming_sessions": 109
+      "upcoming_sessions": 107
     },
     "nrghaus": {
-      "upcoming_sessions": 51
+      "upcoming_sessions": 50
     },
     "sweattonic": {
-      "upcoming_sessions": 272
+      "upcoming_sessions": 271
     },
     "recess": {
       "upcoming_sessions": 31
@@ -59,7 +59,7 @@
       "upcoming_sessions": 6
     },
     "sacred-sauna-slakthuset": {
-      "upcoming_sessions": 5
+      "upcoming_sessions": 4
     },
     "koti-polanco": {
       "upcoming_sessions": 0
@@ -80,7 +80,7 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 538
+      "upcoming_sessions": 536
     },
     "hot-huts": {
       "upcoming_sessions": 203
@@ -89,7 +89,7 @@
       "upcoming_sessions": 34
     },
     "soma-sauna": {
-      "upcoming_sessions": 18
+      "upcoming_sessions": 17
     },
     "rechill-asok": {
       "upcoming_sessions": 34
@@ -107,7 +107,7 @@
       "upcoming_sessions": 11
     },
     "madre-medellin": {
-      "upcoming_sessions": 164
+      "upcoming_sessions": 163
     }
   }
 }
