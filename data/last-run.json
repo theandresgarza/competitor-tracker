@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-14T04:37:11Z",
+  "ran_at_utc": "2026-12-14T04:52:13Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 54
@@ -35,7 +35,7 @@
       "upcoming_sessions": 9
     },
     "reviva": {
-      "upcoming_sessions": 28
+      "upcoming_sessions": 27
     },
     "offline": {
       "upcoming_sessions": 41
@@ -83,7 +83,7 @@
       "upcoming_sessions": 612
     },
     "hot-huts": {
-      "upcoming_sessions": 350
+      "upcoming_sessions": 348
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 41
@@ -104,7 +104,7 @@
       "error": "HTTP Error 404: Not Found"
     },
     "tawhay-siargao": {
-      "upcoming_sessions": 11
+      "upcoming_sessions": 13
     },
     "madre-medellin": {
       "upcoming_sessions": 126
