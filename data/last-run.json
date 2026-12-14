@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-14T13:52:14Z",
+  "ran_at_utc": "2026-12-14T14:07:14Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 54
@@ -14,22 +14,22 @@
       "upcoming_sessions": 56
     },
     "tality-squamish": {
-      "upcoming_sessions": 60
+      "upcoming_sessions": 58
     },
     "tality-sherwood-park": {
       "upcoming_sessions": 0
     },
     "othership": {
-      "upcoming_sessions": 580
+      "upcoming_sessions": 576
     },
     "kolm": {
-      "upcoming_sessions": 45
+      "upcoming_sessions": 44
     },
     "aetherhaus": {
       "upcoming_sessions": 30
     },
     "tevah": {
-      "upcoming_sessions": 73
+      "upcoming_sessions": 72
     },
     "goodsauna": {
       "upcoming_sessions": 9
@@ -41,13 +41,13 @@
       "upcoming_sessions": 41
     },
     "alter": {
-      "upcoming_sessions": 103
+      "upcoming_sessions": 101
     },
     "nrghaus": {
       "upcoming_sessions": 43
     },
     "sweattonic": {
-      "upcoming_sessions": 284
+      "upcoming_sessions": 282
     },
     "recess": {
       "upcoming_sessions": 33
@@ -80,10 +80,10 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 570
+      "upcoming_sessions": 568
     },
     "hot-huts": {
-      "upcoming_sessions": 332
+      "upcoming_sessions": 331
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 34
