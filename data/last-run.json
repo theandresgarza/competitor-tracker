@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-14T03:07:12Z",
+  "ran_at_utc": "2026-12-14T03:22:12Z",
   "studios": {
     "tality-mount-pleasant": {
       "error": "HTTP Error 503: Service Unavailable"
@@ -83,7 +83,7 @@
       "upcoming_sessions": 612
     },
     "hot-huts": {
-      "upcoming_sessions": 359
+      "upcoming_sessions": 357
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 42
