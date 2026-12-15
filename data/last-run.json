@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-15T03:22:18Z",
+  "ran_at_utc": "2026-12-15T03:37:15Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 55
@@ -29,7 +29,7 @@
       "upcoming_sessions": 31
     },
     "tevah": {
-      "upcoming_sessions": 77
+      "upcoming_sessions": 76
     },
     "goodsauna": {
       "upcoming_sessions": 12
@@ -83,7 +83,7 @@
       "upcoming_sessions": 612
     },
     "hot-huts": {
-      "upcoming_sessions": 532
+      "upcoming_sessions": 531
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 45
@@ -107,7 +107,7 @@
       "upcoming_sessions": 11
     },
     "madre-medellin": {
-      "error": "Remote end closed connection without response"
+      "upcoming_sessions": 126
     }
   }
 }
