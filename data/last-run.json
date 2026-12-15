@@ -1,26 +1,26 @@
 {
-  "ran_at_utc": "2026-12-15T01:52:13Z",
+  "ran_at_utc": "2026-12-15T02:07:18Z",
   "studios": {
     "tality-mount-pleasant": {
-      "upcoming_sessions": 57
+      "upcoming_sessions": 56
     },
     "tality-kitsilano": {
-      "upcoming_sessions": 62
+      "upcoming_sessions": 61
     },
     "tality-shipyards": {
-      "upcoming_sessions": 64
+      "upcoming_sessions": 63
     },
     "tality-kelowna": {
-      "upcoming_sessions": 59
+      "upcoming_sessions": 58
     },
     "tality-squamish": {
-      "upcoming_sessions": 62
+      "upcoming_sessions": 61
     },
     "tality-sherwood-park": {
       "upcoming_sessions": 13
     },
     "othership": {
-      "upcoming_sessions": 635
+      "upcoming_sessions": 631
     },
     "kolm": {
       "upcoming_sessions": 57
@@ -29,7 +29,7 @@
       "upcoming_sessions": 32
     },
     "tevah": {
-      "upcoming_sessions": 79
+      "upcoming_sessions": 78
     },
     "goodsauna": {
       "upcoming_sessions": 12
@@ -38,13 +38,13 @@
       "upcoming_sessions": 30
     },
     "offline": {
-      "upcoming_sessions": 46
+      "upcoming_sessions": 45
     },
     "alter": {
       "upcoming_sessions": 125
     },
     "nrghaus": {
-      "upcoming_sessions": 48
+      "upcoming_sessions": 47
     },
     "sweattonic": {
       "upcoming_sessions": 299
@@ -83,7 +83,7 @@
       "upcoming_sessions": 612
     },
     "hot-huts": {
-      "upcoming_sessions": 540
+      "upcoming_sessions": 539
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 45
@@ -92,10 +92,10 @@
       "upcoming_sessions": 32
     },
     "rechill-asok": {
-      "upcoming_sessions": 48
+      "upcoming_sessions": 47
     },
     "rechill-thonglor": {
-      "upcoming_sessions": 46
+      "upcoming_sessions": 45
     },
     "longevity-labs": {
       "upcoming_sessions": 40
@@ -104,10 +104,10 @@
       "error": "HTTP Error 404: Not Found"
     },
     "tawhay-siargao": {
-      "upcoming_sessions": 13
+      "upcoming_sessions": 11
     },
     "madre-medellin": {
-      "upcoming_sessions": 127
+      "upcoming_sessions": 126
     }
   }
 }
