@@ -1,11 +1,11 @@
 {
-  "ran_at_utc": "2026-12-15T05:37:12Z",
+  "ran_at_utc": "2026-12-15T05:52:14Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 54
     },
     "tality-kitsilano": {
-      "upcoming_sessions": 59
+      "upcoming_sessions": 58
     },
     "tality-shipyards": {
       "upcoming_sessions": 61
@@ -83,7 +83,7 @@
       "upcoming_sessions": 612
     },
     "hot-huts": {
-      "upcoming_sessions": 514
+      "upcoming_sessions": 511
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 43
