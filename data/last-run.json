@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-16T18:07:14Z",
+  "ran_at_utc": "2026-12-16T18:22:13Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 49
@@ -47,10 +47,10 @@
       "upcoming_sessions": 58
     },
     "sweattonic": {
-      "upcoming_sessions": 246
+      "upcoming_sessions": 245
     },
     "recess": {
-      "upcoming_sessions": 44
+      "upcoming_sessions": 43
     },
     "joy": {
       "upcoming_sessions": 28
@@ -80,7 +80,7 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 505
+      "upcoming_sessions": 501
     },
     "hot-huts": {
       "upcoming_sessions": 497
@@ -107,7 +107,7 @@
       "upcoming_sessions": 13
     },
     "madre-medellin": {
-      "upcoming_sessions": 155
+      "upcoming_sessions": 154
     }
   }
 }
