@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-17T07:52:14Z",
+  "ran_at_utc": "2026-12-17T08:07:12Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 58
@@ -26,7 +26,7 @@
       "upcoming_sessions": 65
     },
     "aetherhaus": {
-      "upcoming_sessions": 29
+      "upcoming_sessions": 30
     },
     "tevah": {
       "upcoming_sessions": 86
@@ -92,10 +92,10 @@
       "upcoming_sessions": 40
     },
     "rechill-asok": {
-      "upcoming_sessions": 43
+      "upcoming_sessions": 42
     },
     "rechill-thonglor": {
-      "upcoming_sessions": 40
+      "upcoming_sessions": 39
     },
     "longevity-labs": {
       "upcoming_sessions": 35
