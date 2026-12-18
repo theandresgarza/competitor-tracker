@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-18T15:22:19Z",
+  "ran_at_utc": "2026-12-18T15:37:17Z",
   "studios": {
     "tality-mount-pleasant": {
       "error": "The read operation timed out"
@@ -20,7 +20,7 @@
       "error": "The read operation timed out"
     },
     "othership": {
-      "error": "The read operation timed out"
+      "upcoming_sessions": 600
     },
     "kolm": {
       "error": "The read operation timed out"
@@ -32,7 +32,7 @@
       "error": "The read operation timed out"
     },
     "goodsauna": {
-      "error": "The read operation timed out"
+      "upcoming_sessions": 15
     },
     "reviva": {
       "upcoming_sessions": 38
@@ -47,7 +47,7 @@
       "error": "The read operation timed out"
     },
     "sweattonic": {
-      "upcoming_sessions": 292
+      "upcoming_sessions": 290
     },
     "recess": {
       "error": "The read operation timed out"
@@ -56,10 +56,10 @@
       "upcoming_sessions": 29
     },
     "sacred-sauna-mood": {
-      "upcoming_sessions": 13
+      "upcoming_sessions": 12
     },
     "sacred-sauna-slakthuset": {
-      "upcoming_sessions": 18
+      "upcoming_sessions": 17
     },
     "koti-polanco": {
       "error": "The read operation timed out"
@@ -80,7 +80,7 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 512
+      "upcoming_sessions": 510
     },
     "hot-huts": {
       "upcoming_sessions": 397
@@ -107,7 +107,7 @@
       "upcoming_sessions": 12
     },
     "madre-medellin": {
-      "upcoming_sessions": 165
+      "upcoming_sessions": 164
     }
   }
 }
