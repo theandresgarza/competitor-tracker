@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-18T09:37:12Z",
+  "ran_at_utc": "2026-12-18T09:52:18Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 60
@@ -74,7 +74,7 @@
       "upcoming_sessions": 0
     },
     "arc-canary-wharf": {
-      "upcoming_sessions": 41
+      "upcoming_sessions": 40
     },
     "kold-bcn": {
       "error": "HTTP Error 400: Bad Request"
@@ -83,7 +83,7 @@
       "upcoming_sessions": 570
     },
     "hot-huts": {
-      "upcoming_sessions": 481
+      "upcoming_sessions": 480
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 35
