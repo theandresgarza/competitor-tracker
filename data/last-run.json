@@ -1,56 +1,56 @@
 {
-  "ran_at_utc": "2026-12-18T14:37:15Z",
+  "ran_at_utc": "2026-12-18T14:52:18Z",
   "studios": {
     "tality-mount-pleasant": {
-      "upcoming_sessions": 60
+      "error": "The read operation timed out"
     },
     "tality-kitsilano": {
-      "upcoming_sessions": 60
+      "error": "The read operation timed out"
     },
     "tality-shipyards": {
-      "upcoming_sessions": 60
+      "error": "The read operation timed out"
     },
     "tality-kelowna": {
-      "upcoming_sessions": 50
+      "error": "The read operation timed out"
     },
     "tality-squamish": {
-      "upcoming_sessions": 58
+      "error": "The read operation timed out"
     },
     "tality-sherwood-park": {
-      "upcoming_sessions": 46
+      "error": "The read operation timed out"
     },
     "othership": {
-      "upcoming_sessions": 603
+      "error": "The read operation timed out"
     },
     "kolm": {
-      "upcoming_sessions": 58
+      "error": "The read operation timed out"
     },
     "aetherhaus": {
       "upcoming_sessions": 28
     },
     "tevah": {
-      "upcoming_sessions": 79
+      "error": "The read operation timed out"
     },
     "goodsauna": {
-      "upcoming_sessions": 15
+      "error": "The read operation timed out"
     },
     "reviva": {
       "upcoming_sessions": 38
     },
     "offline": {
-      "upcoming_sessions": 38
+      "error": "The read operation timed out"
     },
     "alter": {
-      "upcoming_sessions": 152
+      "error": "The read operation timed out"
     },
     "nrghaus": {
-      "upcoming_sessions": 71
+      "error": "The read operation timed out"
     },
     "sweattonic": {
-      "upcoming_sessions": 296
+      "upcoming_sessions": 295
     },
     "recess": {
-      "upcoming_sessions": 31
+      "error": "The read operation timed out"
     },
     "joy": {
       "upcoming_sessions": 29
@@ -62,28 +62,28 @@
       "upcoming_sessions": 18
     },
     "koti-polanco": {
-      "upcoming_sessions": 0
+      "error": "The read operation timed out"
     },
     "koti-condesa": {
-      "upcoming_sessions": 0
+      "error": "The read operation timed out"
     },
     "koti-lomas": {
-      "upcoming_sessions": 0
+      "error": "The read operation timed out"
     },
     "koti-roma": {
-      "upcoming_sessions": 0
+      "error": "The read operation timed out"
     },
     "arc-canary-wharf": {
-      "upcoming_sessions": 36
+      "error": "The read operation timed out"
     },
     "kold-bcn": {
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 521
+      "upcoming_sessions": 517
     },
     "hot-huts": {
-      "upcoming_sessions": 413
+      "upcoming_sessions": 407
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 31
