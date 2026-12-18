@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-18T00:07:14Z",
+  "ran_at_utc": "2026-12-18T00:22:16Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 64
@@ -11,7 +11,7 @@
       "upcoming_sessions": 66
     },
     "tality-kelowna": {
-      "upcoming_sessions": 60
+      "upcoming_sessions": 59
     },
     "tality-squamish": {
       "upcoming_sessions": 63
@@ -80,7 +80,7 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 574
+      "upcoming_sessions": 571
     },
     "hot-huts": {
       "upcoming_sessions": 592
@@ -107,7 +107,7 @@
       "upcoming_sessions": 15
     },
     "madre-medellin": {
-      "upcoming_sessions": 133
+      "upcoming_sessions": 132
     }
   }
 }
