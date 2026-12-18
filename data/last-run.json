@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-18T14:52:18Z",
+  "ran_at_utc": "2026-12-18T15:07:34Z",
   "studios": {
     "tality-mount-pleasant": {
       "error": "The read operation timed out"
@@ -47,7 +47,7 @@
       "error": "The read operation timed out"
     },
     "sweattonic": {
-      "upcoming_sessions": 295
+      "upcoming_sessions": 293
     },
     "recess": {
       "error": "The read operation timed out"
@@ -80,16 +80,16 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 517
+      "upcoming_sessions": 515
     },
     "hot-huts": {
-      "upcoming_sessions": 407
+      "upcoming_sessions": 401
     },
     "saunahaus-cape-town": {
-      "upcoming_sessions": 31
+      "upcoming_sessions": 30
     },
     "soma-sauna": {
-      "upcoming_sessions": 27
+      "upcoming_sessions": 26
     },
     "rechill-asok": {
       "upcoming_sessions": 37
@@ -107,7 +107,7 @@
       "upcoming_sessions": 12
     },
     "madre-medellin": {
-      "upcoming_sessions": 167
+      "upcoming_sessions": 166
     }
   }
 }
