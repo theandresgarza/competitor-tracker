@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-19T11:52:17Z",
+  "ran_at_utc": "2026-12-19T12:07:17Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 60
@@ -47,7 +47,7 @@
       "upcoming_sessions": 64
     },
     "sweattonic": {
-      "upcoming_sessions": 319
+      "upcoming_sessions": 317
     },
     "recess": {
       "upcoming_sessions": 36
@@ -56,10 +56,10 @@
       "upcoming_sessions": 45
     },
     "sacred-sauna-mood": {
-      "upcoming_sessions": 13
+      "upcoming_sessions": 12
     },
     "sacred-sauna-slakthuset": {
-      "upcoming_sessions": 16
+      "upcoming_sessions": 15
     },
     "koti-polanco": {
       "upcoming_sessions": 0
@@ -80,25 +80,25 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 559
+      "upcoming_sessions": 557
     },
     "hot-huts": {
-      "upcoming_sessions": 389
+      "upcoming_sessions": 385
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 34
     },
     "soma-sauna": {
-      "upcoming_sessions": 26
+      "upcoming_sessions": 25
     },
     "rechill-asok": {
-      "upcoming_sessions": 31
+      "upcoming_sessions": 30
     },
     "rechill-thonglor": {
-      "upcoming_sessions": 28
+      "upcoming_sessions": 27
     },
     "longevity-labs": {
-      "upcoming_sessions": 23
+      "upcoming_sessions": 22
     },
     "summit-recovery-cebu": {
       "error": "HTTP Error 404: Not Found"
