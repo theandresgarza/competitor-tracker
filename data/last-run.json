@@ -1,35 +1,35 @@
 {
-  "ran_at_utc": "2026-12-20T21:52:16Z",
+  "ran_at_utc": "2026-12-20T22:07:18Z",
   "studios": {
     "tality-mount-pleasant": {
-      "upcoming_sessions": 50
-    },
-    "tality-kitsilano": {
-      "upcoming_sessions": 52
-    },
-    "tality-shipyards": {
-      "upcoming_sessions": 52
-    },
-    "tality-kelowna": {
       "upcoming_sessions": 49
     },
-    "tality-squamish": {
+    "tality-kitsilano": {
       "upcoming_sessions": 51
     },
+    "tality-shipyards": {
+      "upcoming_sessions": 51
+    },
+    "tality-kelowna": {
+      "upcoming_sessions": 48
+    },
+    "tality-squamish": {
+      "upcoming_sessions": 50
+    },
     "tality-sherwood-park": {
-      "upcoming_sessions": 26
+      "upcoming_sessions": 25
     },
     "othership": {
-      "upcoming_sessions": 487
+      "upcoming_sessions": 483
     },
     "kolm": {
-      "upcoming_sessions": 38
+      "upcoming_sessions": 37
     },
     "aetherhaus": {
       "upcoming_sessions": 25
     },
     "tevah": {
-      "upcoming_sessions": 65
+      "upcoming_sessions": 64
     },
     "goodsauna": {
       "upcoming_sessions": 9
@@ -38,16 +38,16 @@
       "upcoming_sessions": 33
     },
     "offline": {
-      "upcoming_sessions": 34
+      "upcoming_sessions": 33
     },
     "alter": {
-      "upcoming_sessions": 100
+      "upcoming_sessions": 98
     },
     "nrghaus": {
-      "upcoming_sessions": 44
+      "upcoming_sessions": 43
     },
     "sweattonic": {
-      "upcoming_sessions": 241
+      "upcoming_sessions": 239
     },
     "recess": {
       "upcoming_sessions": 37
@@ -80,7 +80,7 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 475
+      "upcoming_sessions": 473
     },
     "hot-huts": {
       "upcoming_sessions": 312
@@ -89,7 +89,7 @@
       "upcoming_sessions": 32
     },
     "soma-sauna": {
-      "upcoming_sessions": 16
+      "error": "HTTP Error 502: Bad Gateway"
     },
     "rechill-asok": {
       "upcoming_sessions": 29
@@ -107,7 +107,7 @@
       "upcoming_sessions": 8
     },
     "madre-medellin": {
-      "upcoming_sessions": 92
+      "upcoming_sessions": 91
     }
   }
 }
