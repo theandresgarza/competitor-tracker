@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-20T17:37:16Z",
+  "ran_at_utc": "2026-12-20T17:42:55Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 54
@@ -80,7 +80,7 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 521
+      "upcoming_sessions": 519
     },
     "hot-huts": {
       "upcoming_sessions": 312
@@ -107,7 +107,7 @@
       "upcoming_sessions": 8
     },
     "madre-medellin": {
-      "upcoming_sessions": 108
+      "upcoming_sessions": 107
     }
   }
 }
