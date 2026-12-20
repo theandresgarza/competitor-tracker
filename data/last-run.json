@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-20T01:37:17Z",
+  "ran_at_utc": "2026-12-20T01:52:18Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 61
@@ -20,7 +20,7 @@
       "upcoming_sessions": 35
     },
     "othership": {
-      "upcoming_sessions": 607
+      "upcoming_sessions": 605
     },
     "kolm": {
       "upcoming_sessions": 50
@@ -89,7 +89,7 @@
       "upcoming_sessions": 41
     },
     "soma-sauna": {
-      "upcoming_sessions": 28
+      "error": "HTTP Error 503: Service Unavailable"
     },
     "rechill-asok": {
       "upcoming_sessions": 40
@@ -104,10 +104,10 @@
       "error": "HTTP Error 404: Not Found"
     },
     "tawhay-siargao": {
-      "upcoming_sessions": 13
+      "error": "HTTP Error 503: Service Unavailable"
     },
     "madre-medellin": {
-      "upcoming_sessions": 95
+      "upcoming_sessions": 94
     }
   }
 }
