@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-21T01:22:21Z",
+  "ran_at_utc": "2026-12-21T01:37:31Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 53
@@ -20,7 +20,7 @@
       "upcoming_sessions": 29
     },
     "othership": {
-      "upcoming_sessions": 647
+      "upcoming_sessions": 643
     },
     "kolm": {
       "upcoming_sessions": 40
@@ -29,7 +29,7 @@
       "upcoming_sessions": 28
     },
     "tevah": {
-      "upcoming_sessions": 70
+      "upcoming_sessions": 69
     },
     "goodsauna": {
       "upcoming_sessions": 7
@@ -41,16 +41,16 @@
       "upcoming_sessions": 30
     },
     "alter": {
-      "upcoming_sessions": 116
+      "upcoming_sessions": 114
     },
     "nrghaus": {
-      "upcoming_sessions": 57
+      "upcoming_sessions": 56
     },
     "sweattonic": {
       "upcoming_sessions": 282
     },
     "recess": {
-      "upcoming_sessions": 41
+      "upcoming_sessions": 40
     },
     "joy": {
       "upcoming_sessions": 42
@@ -83,7 +83,7 @@
       "upcoming_sessions": 612
     },
     "hot-huts": {
-      "upcoming_sessions": 394
+      "upcoming_sessions": 393
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 43
@@ -107,7 +107,7 @@
       "upcoming_sessions": 12
     },
     "madre-medellin": {
-      "upcoming_sessions": 81
+      "upcoming_sessions": 80
     }
   }
 }
