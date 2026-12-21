@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-21T09:52:31Z",
+  "ran_at_utc": "2026-12-21T10:07:19Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 50
@@ -80,7 +80,7 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 612
+      "upcoming_sessions": 610
     },
     "hot-huts": {
       "upcoming_sessions": 403
@@ -92,10 +92,10 @@
       "upcoming_sessions": 20
     },
     "rechill-asok": {
-      "upcoming_sessions": 32
+      "upcoming_sessions": 31
     },
     "rechill-thonglor": {
-      "upcoming_sessions": 32
+      "upcoming_sessions": 31
     },
     "longevity-labs": {
       "upcoming_sessions": 32
