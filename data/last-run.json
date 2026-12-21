@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-21T15:37:35Z",
+  "ran_at_utc": "2026-12-21T15:52:18Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 48
@@ -20,7 +20,7 @@
       "upcoming_sessions": 28
     },
     "othership": {
-      "upcoming_sessions": 566
+      "upcoming_sessions": 562
     },
     "kolm": {
       "upcoming_sessions": 35
@@ -47,7 +47,7 @@
       "upcoming_sessions": 49
     },
     "sweattonic": {
-      "upcoming_sessions": 253
+      "upcoming_sessions": 252
     },
     "recess": {
       "upcoming_sessions": 39
@@ -74,16 +74,16 @@
       "upcoming_sessions": 0
     },
     "arc-canary-wharf": {
-      "upcoming_sessions": 26
+      "upcoming_sessions": 25
     },
     "kold-bcn": {
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 552
+      "upcoming_sessions": 549
     },
     "hot-huts": {
-      "upcoming_sessions": 348
+      "upcoming_sessions": 345
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 34
