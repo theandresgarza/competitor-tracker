@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-21T09:47:14Z",
+  "ran_at_utc": "2026-12-21T09:52:31Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 50
@@ -74,7 +74,7 @@
       "upcoming_sessions": 0
     },
     "arc-canary-wharf": {
-      "upcoming_sessions": 31
+      "upcoming_sessions": 30
     },
     "kold-bcn": {
       "error": "HTTP Error 400: Bad Request"
