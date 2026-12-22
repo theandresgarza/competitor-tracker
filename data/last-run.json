@@ -1,35 +1,35 @@
 {
-  "ran_at_utc": "2026-12-22T16:52:17Z",
+  "ran_at_utc": "2026-12-22T17:07:20Z",
   "studios": {
     "tality-mount-pleasant": {
-      "upcoming_sessions": 35
-    },
-    "tality-kitsilano": {
-      "upcoming_sessions": 38
-    },
-    "tality-shipyards": {
       "upcoming_sessions": 34
     },
+    "tality-kitsilano": {
+      "upcoming_sessions": 37
+    },
+    "tality-shipyards": {
+      "upcoming_sessions": 33
+    },
     "tality-kelowna": {
-      "upcoming_sessions": 47
+      "upcoming_sessions": 46
     },
     "tality-squamish": {
-      "upcoming_sessions": 35
+      "upcoming_sessions": 34
     },
     "tality-sherwood-park": {
       "upcoming_sessions": 21
     },
     "othership": {
-      "upcoming_sessions": 597
+      "upcoming_sessions": 593
     },
     "kolm": {
       "upcoming_sessions": 29
     },
     "aetherhaus": {
-      "upcoming_sessions": 21
+      "upcoming_sessions": 20
     },
     "tevah": {
-      "upcoming_sessions": 47
+      "upcoming_sessions": 46
     },
     "goodsauna": {
       "upcoming_sessions": 6
@@ -38,7 +38,7 @@
       "upcoming_sessions": 25
     },
     "offline": {
-      "upcoming_sessions": 19
+      "upcoming_sessions": 18
     },
     "alter": {
       "upcoming_sessions": 74
@@ -47,19 +47,19 @@
       "upcoming_sessions": 47
     },
     "sweattonic": {
-      "upcoming_sessions": 162
+      "upcoming_sessions": 160
     },
     "recess": {
-      "upcoming_sessions": 31
+      "upcoming_sessions": 30
     },
     "joy": {
-      "upcoming_sessions": 26
+      "upcoming_sessions": 25
     },
     "sacred-sauna-mood": {
-      "upcoming_sessions": 4
+      "error": "The read operation timed out"
     },
     "sacred-sauna-slakthuset": {
-      "upcoming_sessions": 3
+      "error": "The read operation timed out"
     },
     "koti-polanco": {
       "upcoming_sessions": 0
@@ -80,16 +80,16 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 538
+      "upcoming_sessions": 536
     },
     "hot-huts": {
       "upcoming_sessions": 228
     },
     "saunahaus-cape-town": {
-      "upcoming_sessions": 23
+      "upcoming_sessions": 22
     },
     "soma-sauna": {
-      "upcoming_sessions": 13
+      "upcoming_sessions": 12
     },
     "rechill-asok": {
       "upcoming_sessions": 37
