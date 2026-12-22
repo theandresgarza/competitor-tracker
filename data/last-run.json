@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-22T11:52:20Z",
+  "ran_at_utc": "2026-12-22T12:07:17Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 38
@@ -20,7 +20,7 @@
       "upcoming_sessions": 21
     },
     "othership": {
-      "upcoming_sessions": 640
+      "upcoming_sessions": 636
     },
     "kolm": {
       "upcoming_sessions": 29
@@ -47,13 +47,13 @@
       "upcoming_sessions": 47
     },
     "sweattonic": {
-      "upcoming_sessions": 191
+      "upcoming_sessions": 189
     },
     "recess": {
       "upcoming_sessions": 32
     },
     "joy": {
-      "upcoming_sessions": 34
+      "upcoming_sessions": 33
     },
     "sacred-sauna-mood": {
       "upcoming_sessions": 6
@@ -80,16 +80,16 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 591
+      "upcoming_sessions": 589
     },
     "hot-huts": {
-      "upcoming_sessions": 291
+      "upcoming_sessions": 289
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 26
     },
     "soma-sauna": {
-      "upcoming_sessions": 18
+      "upcoming_sessions": 17
     },
     "rechill-asok": {
       "upcoming_sessions": 37
@@ -98,7 +98,7 @@
       "upcoming_sessions": 37
     },
     "longevity-labs": {
-      "upcoming_sessions": 32
+      "upcoming_sessions": 31
     },
     "summit-recovery-cebu": {
       "error": "HTTP Error 404: Not Found"
