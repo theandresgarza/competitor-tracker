@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-23T07:07:32Z",
+  "ran_at_utc": "2026-12-23T07:22:19Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 35
@@ -107,7 +107,7 @@
       "upcoming_sessions": 11
     },
     "madre-medellin": {
-      "error": "Remote end closed connection without response"
+      "upcoming_sessions": 68
     }
   }
 }
