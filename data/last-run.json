@@ -1,29 +1,29 @@
 {
-  "ran_at_utc": "2026-12-23T22:52:19Z",
+  "ran_at_utc": "2026-12-23T23:07:32Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 25
     },
     "tality-kitsilano": {
-      "upcoming_sessions": 30
-    },
-    "tality-shipyards": {
-      "upcoming_sessions": 30
-    },
-    "tality-kelowna": {
-      "upcoming_sessions": 41
-    },
-    "tality-squamish": {
       "upcoming_sessions": 29
     },
+    "tality-shipyards": {
+      "upcoming_sessions": 29
+    },
+    "tality-kelowna": {
+      "upcoming_sessions": 40
+    },
+    "tality-squamish": {
+      "upcoming_sessions": 28
+    },
     "tality-sherwood-park": {
-      "upcoming_sessions": 24
+      "upcoming_sessions": 23
     },
     "othership": {
       "upcoming_sessions": 530
     },
     "kolm": {
-      "upcoming_sessions": 31
+      "upcoming_sessions": 30
     },
     "aetherhaus": {
       "upcoming_sessions": 17
@@ -38,13 +38,13 @@
       "upcoming_sessions": 22
     },
     "offline": {
-      "upcoming_sessions": 16
+      "upcoming_sessions": 15
     },
     "alter": {
-      "upcoming_sessions": 60
+      "upcoming_sessions": 58
     },
     "nrghaus": {
-      "upcoming_sessions": 53
+      "upcoming_sessions": 52
     },
     "sweattonic": {
       "upcoming_sessions": 133
@@ -80,7 +80,7 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 454
+      "upcoming_sessions": 452
     },
     "hot-huts": {
       "upcoming_sessions": 155
@@ -107,7 +107,7 @@
       "upcoming_sessions": 10
     },
     "madre-medellin": {
-      "upcoming_sessions": 52
+      "upcoming_sessions": 51
     }
   }
 }
