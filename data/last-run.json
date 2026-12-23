@@ -1,35 +1,35 @@
 {
-  "ran_at_utc": "2026-12-23T16:52:21Z",
+  "ran_at_utc": "2026-12-23T17:07:18Z",
   "studios": {
     "tality-mount-pleasant": {
-      "upcoming_sessions": 32
+      "upcoming_sessions": 31
     },
     "tality-kitsilano": {
-      "upcoming_sessions": 36
+      "upcoming_sessions": 35
     },
     "tality-shipyards": {
-      "upcoming_sessions": 36
+      "upcoming_sessions": 35
     },
     "tality-kelowna": {
-      "upcoming_sessions": 47
+      "upcoming_sessions": 46
     },
     "tality-squamish": {
-      "upcoming_sessions": 35
+      "upcoming_sessions": 34
     },
     "tality-sherwood-park": {
       "upcoming_sessions": 27
     },
     "othership": {
-      "upcoming_sessions": 620
+      "upcoming_sessions": 616
     },
     "kolm": {
       "upcoming_sessions": 37
     },
     "aetherhaus": {
-      "upcoming_sessions": 21
+      "upcoming_sessions": 20
     },
     "tevah": {
-      "upcoming_sessions": 49
+      "upcoming_sessions": 48
     },
     "goodsauna": {
       "upcoming_sessions": 9
@@ -38,7 +38,7 @@
       "upcoming_sessions": 26
     },
     "offline": {
-      "upcoming_sessions": 19
+      "upcoming_sessions": 18
     },
     "alter": {
       "upcoming_sessions": 72
@@ -47,16 +47,16 @@
       "upcoming_sessions": 59
     },
     "sweattonic": {
-      "upcoming_sessions": 156
+      "upcoming_sessions": 154
     },
     "recess": {
-      "upcoming_sessions": 25
+      "upcoming_sessions": 24
     },
     "joy": {
-      "upcoming_sessions": 28
+      "upcoming_sessions": 27
     },
     "sacred-sauna-mood": {
-      "upcoming_sessions": 3
+      "upcoming_sessions": 2
     },
     "sacred-sauna-slakthuset": {
       "upcoming_sessions": 5
@@ -80,16 +80,16 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 517
+      "upcoming_sessions": 515
     },
     "hot-huts": {
       "upcoming_sessions": 155
     },
     "saunahaus-cape-town": {
-      "upcoming_sessions": 21
+      "upcoming_sessions": 20
     },
     "soma-sauna": {
-      "upcoming_sessions": 5
+      "upcoming_sessions": 4
     },
     "rechill-asok": {
       "upcoming_sessions": 38
