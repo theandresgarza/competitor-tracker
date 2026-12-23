@@ -1,26 +1,26 @@
 {
-  "ran_at_utc": "2026-12-23T01:52:20Z",
+  "ran_at_utc": "2026-12-23T02:07:20Z",
   "studios": {
     "tality-mount-pleasant": {
-      "upcoming_sessions": 38
+      "upcoming_sessions": 37
     },
     "tality-kitsilano": {
-      "upcoming_sessions": 42
+      "upcoming_sessions": 41
     },
     "tality-shipyards": {
-      "upcoming_sessions": 41
+      "upcoming_sessions": 40
     },
     "tality-kelowna": {
-      "upcoming_sessions": 52
+      "upcoming_sessions": 51
     },
     "tality-squamish": {
-      "upcoming_sessions": 41
+      "upcoming_sessions": 40
     },
     "tality-sherwood-park": {
-      "upcoming_sessions": 28
+      "upcoming_sessions": 27
     },
     "othership": {
-      "upcoming_sessions": 678
+      "upcoming_sessions": 674
     },
     "kolm": {
       "upcoming_sessions": 42
@@ -29,7 +29,7 @@
       "upcoming_sessions": 23
     },
     "tevah": {
-      "upcoming_sessions": 56
+      "upcoming_sessions": 55
     },
     "goodsauna": {
       "upcoming_sessions": 10
@@ -38,13 +38,13 @@
       "upcoming_sessions": 29
     },
     "offline": {
-      "upcoming_sessions": 25
+      "upcoming_sessions": 24
     },
     "alter": {
       "upcoming_sessions": 82
     },
     "nrghaus": {
-      "upcoming_sessions": 61
+      "upcoming_sessions": 60
     },
     "sweattonic": {
       "upcoming_sessions": 185
@@ -83,7 +83,7 @@
       "upcoming_sessions": 591
     },
     "hot-huts": {
-      "upcoming_sessions": 301
+      "upcoming_sessions": 299
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 31
@@ -92,10 +92,10 @@
       "upcoming_sessions": 12
     },
     "rechill-asok": {
-      "upcoming_sessions": 49
+      "upcoming_sessions": 48
     },
     "rechill-thonglor": {
-      "upcoming_sessions": 48
+      "upcoming_sessions": 47
     },
     "longevity-labs": {
       "upcoming_sessions": 38
@@ -107,7 +107,7 @@
       "upcoming_sessions": 11
     },
     "madre-medellin": {
-      "upcoming_sessions": 27
+      "upcoming_sessions": 26
     }
   }
 }
