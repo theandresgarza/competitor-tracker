@@ -1,8 +1,8 @@
 {
-  "ran_at_utc": "2026-12-24T00:22:18Z",
+  "ran_at_utc": "2026-12-24T00:37:18Z",
   "studios": {
     "tality-mount-pleasant": {
-      "upcoming_sessions": 40
+      "upcoming_sessions": 39
     },
     "tality-kitsilano": {
       "upcoming_sessions": 43
@@ -26,10 +26,10 @@
       "upcoming_sessions": 49
     },
     "aetherhaus": {
-      "upcoming_sessions": 24
+      "upcoming_sessions": 23
     },
     "tevah": {
-      "upcoming_sessions": 60
+      "upcoming_sessions": 59
     },
     "goodsauna": {
       "upcoming_sessions": 14
@@ -41,16 +41,16 @@
       "upcoming_sessions": 24
     },
     "alter": {
-      "upcoming_sessions": 96
+      "upcoming_sessions": 94
     },
     "nrghaus": {
-      "upcoming_sessions": 68
+      "upcoming_sessions": 67
     },
     "sweattonic": {
       "upcoming_sessions": 206
     },
     "recess": {
-      "upcoming_sessions": 23
+      "upcoming_sessions": 22
     },
     "joy": {
       "upcoming_sessions": 30
@@ -80,7 +80,7 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 571
+      "upcoming_sessions": 570
     },
     "hot-huts": {
       "upcoming_sessions": 291
@@ -104,10 +104,10 @@
       "error": "HTTP Error 404: Not Found"
     },
     "tawhay-siargao": {
-      "upcoming_sessions": 12
+      "upcoming_sessions": 11
     },
     "madre-medellin": {
-      "upcoming_sessions": 49
+      "upcoming_sessions": 48
     }
   }
 }
