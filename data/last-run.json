@@ -1,26 +1,26 @@
 {
-  "ran_at_utc": "2026-12-24T01:52:16Z",
+  "ran_at_utc": "2026-12-24T02:07:21Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 39
     },
     "tality-kitsilano": {
-      "upcoming_sessions": 42
+      "upcoming_sessions": 41
     },
     "tality-shipyards": {
-      "upcoming_sessions": 41
+      "upcoming_sessions": 40
     },
     "tality-kelowna": {
-      "upcoming_sessions": 52
+      "upcoming_sessions": 51
     },
     "tality-squamish": {
-      "upcoming_sessions": 41
+      "upcoming_sessions": 40
     },
     "tality-sherwood-park": {
-      "upcoming_sessions": 34
+      "upcoming_sessions": 33
     },
     "othership": {
-      "upcoming_sessions": 654
+      "upcoming_sessions": 650
     },
     "kolm": {
       "upcoming_sessions": 48
@@ -29,7 +29,7 @@
       "upcoming_sessions": 23
     },
     "tevah": {
-      "upcoming_sessions": 58
+      "upcoming_sessions": 57
     },
     "goodsauna": {
       "upcoming_sessions": 13
@@ -38,13 +38,13 @@
       "upcoming_sessions": 30
     },
     "offline": {
-      "upcoming_sessions": 23
+      "upcoming_sessions": 22
     },
     "alter": {
       "upcoming_sessions": 92
     },
     "nrghaus": {
-      "upcoming_sessions": 65
+      "upcoming_sessions": 64
     },
     "sweattonic": {
       "upcoming_sessions": 204
@@ -83,7 +83,7 @@
       "upcoming_sessions": 570
     },
     "hot-huts": {
-      "upcoming_sessions": 291
+      "upcoming_sessions": 289
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 30
@@ -92,10 +92,10 @@
       "upcoming_sessions": 4
     },
     "rechill-asok": {
-      "upcoming_sessions": 49
+      "upcoming_sessions": 48
     },
     "rechill-thonglor": {
-      "upcoming_sessions": 48
+      "upcoming_sessions": 47
     },
     "longevity-labs": {
       "upcoming_sessions": 40
@@ -104,10 +104,10 @@
       "error": "HTTP Error 404: Not Found"
     },
     "tawhay-siargao": {
-      "upcoming_sessions": 11
+      "upcoming_sessions": 9
     },
     "madre-medellin": {
-      "upcoming_sessions": 43
+      "upcoming_sessions": 42
     }
   }
 }
