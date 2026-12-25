@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-25T11:52:27Z",
+  "ran_at_utc": "2026-12-25T12:07:17Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 45
@@ -80,7 +80,7 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 549
+      "upcoming_sessions": 547
     },
     "hot-huts": {
       "upcoming_sessions": 307
@@ -92,13 +92,13 @@
       "upcoming_sessions": 0
     },
     "rechill-asok": {
-      "upcoming_sessions": 39
-    },
-    "rechill-thonglor": {
       "upcoming_sessions": 38
     },
+    "rechill-thonglor": {
+      "upcoming_sessions": 37
+    },
     "longevity-labs": {
-      "upcoming_sessions": 23
+      "upcoming_sessions": 22
     },
     "summit-recovery-cebu": {
       "error": "HTTP Error 404: Not Found"
