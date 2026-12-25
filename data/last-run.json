@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-25T03:52:18Z",
+  "ran_at_utc": "2026-12-25T04:07:18Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 45
@@ -11,7 +11,7 @@
       "upcoming_sessions": 44
     },
     "tality-kelowna": {
-      "upcoming_sessions": 48
+      "upcoming_sessions": 47
     },
     "tality-squamish": {
       "upcoming_sessions": 45
@@ -92,10 +92,10 @@
       "upcoming_sessions": 0
     },
     "rechill-asok": {
-      "upcoming_sessions": 47
+      "upcoming_sessions": 46
     },
     "rechill-thonglor": {
-      "upcoming_sessions": 46
+      "upcoming_sessions": 45
     },
     "longevity-labs": {
       "upcoming_sessions": 28
