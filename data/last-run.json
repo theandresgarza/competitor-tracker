@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-26T11:07:17Z",
+  "ran_at_utc": "2026-12-26T11:22:32Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 55
@@ -80,13 +80,13 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 568
+      "upcoming_sessions": 564
     },
     "hot-huts": {
       "upcoming_sessions": 398
     },
     "saunahaus-cape-town": {
-      "upcoming_sessions": 33
+      "upcoming_sessions": 32
     },
     "soma-sauna": {
       "upcoming_sessions": 8
