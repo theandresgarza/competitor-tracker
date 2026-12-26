@@ -1,26 +1,26 @@
 {
-  "ran_at_utc": "2026-12-26T18:52:17Z",
+  "ran_at_utc": "2026-12-26T19:07:17Z",
   "studios": {
     "tality-mount-pleasant": {
-      "upcoming_sessions": 52
+      "upcoming_sessions": 51
     },
     "tality-kitsilano": {
-      "upcoming_sessions": 55
-    },
-    "tality-shipyards": {
-      "upcoming_sessions": 56
-    },
-    "tality-kelowna": {
-      "upcoming_sessions": 52
-    },
-    "tality-squamish": {
       "upcoming_sessions": 54
     },
+    "tality-shipyards": {
+      "upcoming_sessions": 55
+    },
+    "tality-kelowna": {
+      "upcoming_sessions": 51
+    },
+    "tality-squamish": {
+      "upcoming_sessions": 53
+    },
     "tality-sherwood-park": {
-      "upcoming_sessions": 35
+      "upcoming_sessions": 34
     },
     "othership": {
-      "upcoming_sessions": 566
+      "upcoming_sessions": 562
     },
     "kolm": {
       "upcoming_sessions": 58
@@ -29,28 +29,28 @@
       "upcoming_sessions": 27
     },
     "tevah": {
-      "upcoming_sessions": 78
+      "upcoming_sessions": 77
     },
     "goodsauna": {
-      "upcoming_sessions": 19
+      "upcoming_sessions": 18
     },
     "reviva": {
       "upcoming_sessions": 36
     },
     "offline": {
-      "upcoming_sessions": 31
+      "upcoming_sessions": 30
     },
     "alter": {
-      "upcoming_sessions": 110
+      "upcoming_sessions": 108
     },
     "nrghaus": {
-      "upcoming_sessions": 58
+      "upcoming_sessions": 57
     },
     "sweattonic": {
-      "upcoming_sessions": 275
+      "upcoming_sessions": 273
     },
     "recess": {
-      "upcoming_sessions": 42
+      "upcoming_sessions": 41
     },
     "joy": {
       "upcoming_sessions": 41
@@ -80,7 +80,7 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 486
+      "upcoming_sessions": 484
     },
     "hot-huts": {
       "upcoming_sessions": 358
@@ -107,7 +107,7 @@
       "upcoming_sessions": 9
     },
     "madre-medellin": {
-      "upcoming_sessions": 120
+      "upcoming_sessions": 119
     }
   }
 }
