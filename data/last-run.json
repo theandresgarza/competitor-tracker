@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-26T07:37:16Z",
+  "ran_at_utc": "2026-12-26T07:52:18Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 55
@@ -35,7 +35,7 @@
       "upcoming_sessions": 20
     },
     "reviva": {
-      "upcoming_sessions": 38
+      "upcoming_sessions": 37
     },
     "offline": {
       "upcoming_sessions": 35
