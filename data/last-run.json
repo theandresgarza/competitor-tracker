@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-26T14:52:18Z",
+  "ran_at_utc": "2026-12-26T15:22:17Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 55
@@ -8,19 +8,19 @@
       "upcoming_sessions": 58
     },
     "tality-shipyards": {
-      "upcoming_sessions": 61
+      "upcoming_sessions": 59
     },
     "tality-kelowna": {
       "upcoming_sessions": 56
     },
     "tality-squamish": {
-      "upcoming_sessions": 58
+      "upcoming_sessions": 57
     },
     "tality-sherwood-park": {
-      "upcoming_sessions": 40
+      "upcoming_sessions": 38
     },
     "othership": {
-      "upcoming_sessions": 597
+      "upcoming_sessions": 593
     },
     "kolm": {
       "upcoming_sessions": 62
@@ -38,28 +38,28 @@
       "upcoming_sessions": 37
     },
     "offline": {
-      "upcoming_sessions": 35
+      "upcoming_sessions": 34
     },
     "alter": {
-      "upcoming_sessions": 126
+      "upcoming_sessions": 124
     },
     "nrghaus": {
       "upcoming_sessions": 64
     },
     "sweattonic": {
-      "upcoming_sessions": 298
+      "upcoming_sessions": 295
     },
     "recess": {
       "upcoming_sessions": 46
     },
     "joy": {
-      "upcoming_sessions": 46
+      "upcoming_sessions": 45
     },
     "sacred-sauna-mood": {
       "upcoming_sessions": 7
     },
     "sacred-sauna-slakthuset": {
-      "upcoming_sessions": 12
+      "upcoming_sessions": 11
     },
     "koti-polanco": {
       "upcoming_sessions": 0
@@ -80,10 +80,10 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 528
+      "upcoming_sessions": 522
     },
     "hot-huts": {
-      "upcoming_sessions": 365
+      "upcoming_sessions": 360
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 30
@@ -107,7 +107,7 @@
       "upcoming_sessions": 9
     },
     "madre-medellin": {
-      "upcoming_sessions": 136
+      "upcoming_sessions": 134
     }
   }
 }
