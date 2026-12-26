@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-26T07:22:19Z",
+  "ran_at_utc": "2026-12-26T07:37:16Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 55
@@ -83,7 +83,7 @@
       "upcoming_sessions": 570
     },
     "hot-huts": {
-      "upcoming_sessions": 399
+      "upcoming_sessions": 398
     },
     "saunahaus-cape-town": {
       "upcoming_sessions": 36
@@ -98,7 +98,7 @@
       "upcoming_sessions": 42
     },
     "longevity-labs": {
-      "upcoming_sessions": 27
+      "upcoming_sessions": 26
     },
     "summit-recovery-cebu": {
       "error": "HTTP Error 404: Not Found"
