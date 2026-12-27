@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-27T21:07:16Z",
+  "ran_at_utc": "2026-12-27T21:22:19Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 47
@@ -20,13 +20,13 @@
       "upcoming_sessions": 26
     },
     "othership": {
-      "upcoming_sessions": 510
+      "upcoming_sessions": 506
     },
     "kolm": {
       "upcoming_sessions": 53
     },
     "aetherhaus": {
-      "upcoming_sessions": 26
+      "upcoming_sessions": 25
     },
     "tevah": {
       "upcoming_sessions": 72
@@ -35,7 +35,7 @@
       "upcoming_sessions": 15
     },
     "reviva": {
-      "upcoming_sessions": 34
+      "upcoming_sessions": 33
     },
     "offline": {
       "upcoming_sessions": 28
@@ -47,13 +47,13 @@
       "upcoming_sessions": 49
     },
     "sweattonic": {
-      "upcoming_sessions": 251
+      "upcoming_sessions": 250
     },
     "recess": {
       "upcoming_sessions": 46
     },
     "joy": {
-      "upcoming_sessions": 38
+      "upcoming_sessions": 37
     },
     "sacred-sauna-mood": {
       "upcoming_sessions": 6
@@ -80,7 +80,7 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 484
+      "upcoming_sessions": 480
     },
     "hot-huts": {
       "upcoming_sessions": 359
@@ -107,7 +107,7 @@
       "upcoming_sessions": 8
     },
     "madre-medellin": {
-      "upcoming_sessions": 95
+      "upcoming_sessions": 94
     }
   }
 }
