@@ -1,59 +1,59 @@
 {
-  "ran_at_utc": "2026-12-27T19:52:22Z",
+  "ran_at_utc": "2026-12-27T20:07:20Z",
   "studios": {
     "tality-mount-pleasant": {
-      "upcoming_sessions": 49
+      "upcoming_sessions": 48
     },
     "tality-kitsilano": {
-      "upcoming_sessions": 54
+      "upcoming_sessions": 53
     },
     "tality-shipyards": {
-      "upcoming_sessions": 53
+      "upcoming_sessions": 52
     },
     "tality-kelowna": {
-      "upcoming_sessions": 51
+      "upcoming_sessions": 50
     },
     "tality-squamish": {
-      "upcoming_sessions": 53
+      "upcoming_sessions": 52
     },
     "tality-sherwood-park": {
-      "upcoming_sessions": 28
+      "upcoming_sessions": 27
     },
     "othership": {
-      "upcoming_sessions": 529
+      "upcoming_sessions": 525
     },
     "kolm": {
-      "upcoming_sessions": 56
+      "upcoming_sessions": 55
     },
     "aetherhaus": {
       "upcoming_sessions": 26
     },
     "tevah": {
-      "upcoming_sessions": 75
+      "upcoming_sessions": 74
     },
     "goodsauna": {
       "upcoming_sessions": 16
     },
     "reviva": {
-      "upcoming_sessions": 35
+      "upcoming_sessions": 34
     },
     "offline": {
-      "upcoming_sessions": 30
+      "upcoming_sessions": 29
     },
     "alter": {
-      "upcoming_sessions": 106
+      "upcoming_sessions": 104
     },
     "nrghaus": {
-      "upcoming_sessions": 47
+      "upcoming_sessions": 51
     },
     "sweattonic": {
-      "upcoming_sessions": 259
+      "upcoming_sessions": 257
     },
     "recess": {
       "upcoming_sessions": 47
     },
     "joy": {
-      "upcoming_sessions": 39
+      "upcoming_sessions": 38
     },
     "sacred-sauna-mood": {
       "upcoming_sessions": 6
@@ -80,7 +80,7 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 496
+      "upcoming_sessions": 494
     },
     "hot-huts": {
       "upcoming_sessions": 359
@@ -107,7 +107,7 @@
       "upcoming_sessions": 8
     },
     "madre-medellin": {
-      "upcoming_sessions": 100
+      "upcoming_sessions": 99
     }
   }
 }
