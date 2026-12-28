@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-28T00:07:34Z",
+  "ran_at_utc": "2026-12-28T00:37:15Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 54
@@ -23,13 +23,13 @@
       "upcoming_sessions": 641
     },
     "kolm": {
-      "upcoming_sessions": 57
+      "upcoming_sessions": 56
     },
     "aetherhaus": {
       "upcoming_sessions": 32
     },
     "tevah": {
-      "upcoming_sessions": 76
+      "upcoming_sessions": 75
     },
     "goodsauna": {
       "upcoming_sessions": 19
@@ -41,16 +41,16 @@
       "upcoming_sessions": 29
     },
     "alter": {
-      "upcoming_sessions": 130
+      "upcoming_sessions": 128
     },
     "nrghaus": {
-      "upcoming_sessions": 54
+      "upcoming_sessions": 53
     },
     "sweattonic": {
-      "upcoming_sessions": 294
+      "upcoming_sessions": 291
     },
     "recess": {
-      "upcoming_sessions": 51
+      "upcoming_sessions": 50
     },
     "joy": {
       "upcoming_sessions": 42
@@ -104,10 +104,10 @@
       "error": "HTTP Error 404: Not Found"
     },
     "tawhay-siargao": {
-      "upcoming_sessions": 13
+      "upcoming_sessions": 12
     },
     "madre-medellin": {
-      "upcoming_sessions": 86
+      "upcoming_sessions": 84
     }
   }
 }
