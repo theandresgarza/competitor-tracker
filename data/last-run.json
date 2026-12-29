@@ -1,20 +1,20 @@
 {
-  "ran_at_utc": "2026-12-29T15:52:17Z",
+  "ran_at_utc": "2026-12-29T16:07:20Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 47
     },
     "tality-kitsilano": {
-      "upcoming_sessions": 56
-    },
-    "tality-shipyards": {
-      "upcoming_sessions": 57
-    },
-    "tality-kelowna": {
       "upcoming_sessions": 55
     },
+    "tality-shipyards": {
+      "upcoming_sessions": 56
+    },
+    "tality-kelowna": {
+      "upcoming_sessions": 53
+    },
     "tality-squamish": {
-      "upcoming_sessions": 58
+      "upcoming_sessions": 57
     },
     "tality-sherwood-park": {
       "upcoming_sessions": 35
@@ -29,7 +29,7 @@
       "upcoming_sessions": 38
     },
     "tevah": {
-      "error": "The read operation timed out"
+      "upcoming_sessions": 65
     },
     "goodsauna": {
       "upcoming_sessions": 18
@@ -41,13 +41,13 @@
       "upcoming_sessions": 22
     },
     "alter": {
-      "error": "The read operation timed out"
+      "upcoming_sessions": 114
     },
     "nrghaus": {
       "upcoming_sessions": 51
     },
     "sweattonic": {
-      "upcoming_sessions": 243
+      "upcoming_sessions": 242
     },
     "recess": {
       "upcoming_sessions": 34
@@ -80,7 +80,7 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 549
+      "upcoming_sessions": 547
     },
     "hot-huts": {
       "upcoming_sessions": 263
@@ -89,7 +89,7 @@
       "upcoming_sessions": 32
     },
     "soma-sauna": {
-      "upcoming_sessions": 10
+      "upcoming_sessions": 9
     },
     "rechill-asok": {
       "upcoming_sessions": 33
