@@ -1,26 +1,26 @@
 {
-  "ran_at_utc": "2026-12-29T15:22:20Z",
+  "ran_at_utc": "2026-12-29T15:37:18Z",
   "studios": {
     "tality-mount-pleasant": {
-      "upcoming_sessions": 47
+      "error": "The read operation timed out"
     },
     "tality-kitsilano": {
-      "upcoming_sessions": 56
+      "error": "The read operation timed out"
     },
     "tality-shipyards": {
-      "upcoming_sessions": 57
+      "error": "The read operation timed out"
     },
     "tality-kelowna": {
-      "upcoming_sessions": 55
+      "error": "The read operation timed out"
     },
     "tality-squamish": {
-      "upcoming_sessions": 58
+      "error": "The read operation timed out"
     },
     "tality-sherwood-park": {
-      "upcoming_sessions": 35
+      "error": "The read operation timed out"
     },
     "othership": {
-      "upcoming_sessions": 588
+      "error": "The read operation timed out"
     },
     "kolm": {
       "upcoming_sessions": 51
@@ -29,10 +29,10 @@
       "upcoming_sessions": 38
     },
     "tevah": {
-      "upcoming_sessions": 66
+      "upcoming_sessions": 65
     },
     "goodsauna": {
-      "upcoming_sessions": 18
+      "error": "The read operation timed out"
     },
     "reviva": {
       "upcoming_sessions": 33
@@ -41,19 +41,19 @@
       "upcoming_sessions": 22
     },
     "alter": {
-      "upcoming_sessions": 114
+      "error": "The read operation timed out"
     },
     "nrghaus": {
-      "upcoming_sessions": 51
+      "error": "The read operation timed out"
     },
     "sweattonic": {
-      "upcoming_sessions": 246
+      "upcoming_sessions": 244
     },
     "recess": {
-      "upcoming_sessions": 34
+      "error": "The read operation timed out"
     },
     "joy": {
-      "upcoming_sessions": 27
+      "upcoming_sessions": 26
     },
     "sacred-sauna-mood": {
       "upcoming_sessions": 4
@@ -80,13 +80,13 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 554
+      "upcoming_sessions": 552
     },
     "hot-huts": {
       "upcoming_sessions": 263
     },
     "saunahaus-cape-town": {
-      "upcoming_sessions": 33
+      "upcoming_sessions": 32
     },
     "soma-sauna": {
       "upcoming_sessions": 10
