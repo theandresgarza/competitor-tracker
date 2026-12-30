@@ -1,38 +1,38 @@
 {
-  "ran_at_utc": "2026-12-30T20:52:18Z",
+  "ran_at_utc": "2026-12-30T21:07:18Z",
   "studios": {
     "tality-mount-pleasant": {
-      "upcoming_sessions": 43
+      "upcoming_sessions": 42
     },
     "tality-kitsilano": {
-      "upcoming_sessions": 51
+      "upcoming_sessions": 50
     },
     "tality-shipyards": {
-      "upcoming_sessions": 54
+      "upcoming_sessions": 53
     },
     "tality-kelowna": {
-      "upcoming_sessions": 49
+      "upcoming_sessions": 48
     },
     "tality-squamish": {
-      "upcoming_sessions": 52
+      "upcoming_sessions": 51
     },
     "tality-sherwood-park": {
-      "upcoming_sessions": 41
+      "upcoming_sessions": 39
     },
     "othership": {
-      "upcoming_sessions": 543
+      "upcoming_sessions": 539
     },
     "kolm": {
-      "upcoming_sessions": 47
+      "upcoming_sessions": 46
     },
     "aetherhaus": {
       "upcoming_sessions": 35
     },
     "tevah": {
-      "upcoming_sessions": 60
+      "upcoming_sessions": 59
     },
     "goodsauna": {
-      "upcoming_sessions": 20
+      "upcoming_sessions": 19
     },
     "reviva": {
       "upcoming_sessions": 32
@@ -41,19 +41,19 @@
       "upcoming_sessions": 21
     },
     "alter": {
-      "upcoming_sessions": 122
+      "upcoming_sessions": 120
     },
     "nrghaus": {
-      "upcoming_sessions": 58
+      "upcoming_sessions": 57
     },
     "sweattonic": {
-      "upcoming_sessions": 211
+      "upcoming_sessions": 209
     },
     "recess": {
       "upcoming_sessions": 16
     },
     "joy": {
-      "upcoming_sessions": 25
+      "upcoming_sessions": 24
     },
     "sacred-sauna-mood": {
       "upcoming_sessions": 6
@@ -80,7 +80,7 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 475
+      "upcoming_sessions": 473
     },
     "hot-huts": {
       "upcoming_sessions": 201
@@ -107,7 +107,7 @@
       "upcoming_sessions": 8
     },
     "madre-medellin": {
-      "upcoming_sessions": 60
+      "upcoming_sessions": 59
     }
   }
 }
