@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2026-12-30T09:52:17Z",
+  "ran_at_utc": "2026-12-30T10:07:21Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 50
@@ -74,13 +74,13 @@
       "upcoming_sessions": 0
     },
     "arc-canary-wharf": {
-      "upcoming_sessions": 26
+      "upcoming_sessions": 25
     },
     "kold-bcn": {
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 591
+      "upcoming_sessions": 589
     },
     "hot-huts": {
       "upcoming_sessions": 266
@@ -89,16 +89,16 @@
       "upcoming_sessions": 36
     },
     "soma-sauna": {
-      "upcoming_sessions": 20
+      "upcoming_sessions": 19
     },
     "rechill-asok": {
-      "upcoming_sessions": 37
+      "upcoming_sessions": 36
     },
     "rechill-thonglor": {
-      "upcoming_sessions": 37
+      "upcoming_sessions": 36
     },
     "longevity-labs": {
-      "upcoming_sessions": 34
+      "upcoming_sessions": 33
     },
     "summit-recovery-cebu": {
       "error": "HTTP Error 404: Not Found"
