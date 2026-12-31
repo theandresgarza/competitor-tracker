@@ -1,35 +1,35 @@
 {
-  "ran_at_utc": "2026-12-31T16:52:14Z",
+  "ran_at_utc": "2026-12-31T17:07:15Z",
   "studios": {
     "tality-mount-pleasant": {
-      "upcoming_sessions": 49
+      "upcoming_sessions": 48
     },
     "tality-kitsilano": {
-      "upcoming_sessions": 55
+      "upcoming_sessions": 54
     },
     "tality-shipyards": {
-      "upcoming_sessions": 59
+      "upcoming_sessions": 58
     },
     "tality-kelowna": {
-      "upcoming_sessions": 55
+      "upcoming_sessions": 54
     },
     "tality-squamish": {
-      "upcoming_sessions": 55
+      "upcoming_sessions": 54
     },
     "tality-sherwood-park": {
-      "upcoming_sessions": 44
+      "upcoming_sessions": 43
     },
     "othership": {
-      "upcoming_sessions": 571
+      "upcoming_sessions": 566
     },
     "kolm": {
-      "upcoming_sessions": 52
+      "upcoming_sessions": 51
     },
     "aetherhaus": {
-      "upcoming_sessions": 37
+      "upcoming_sessions": 36
     },
     "tevah": {
-      "upcoming_sessions": 68
+      "upcoming_sessions": 67
     },
     "goodsauna": {
       "upcoming_sessions": 22
@@ -38,22 +38,22 @@
       "upcoming_sessions": 35
     },
     "offline": {
-      "upcoming_sessions": 26
+      "upcoming_sessions": 25
     },
     "alter": {
-      "upcoming_sessions": 132
+      "upcoming_sessions": 130
     },
     "nrghaus": {
       "upcoming_sessions": 68
     },
     "sweattonic": {
-      "upcoming_sessions": 247
+      "upcoming_sessions": 245
     },
     "recess": {
-      "upcoming_sessions": 20
+      "upcoming_sessions": 19
     },
     "joy": {
-      "upcoming_sessions": 30
+      "upcoming_sessions": 29
     },
     "sacred-sauna-mood": {
       "upcoming_sessions": 11
@@ -80,13 +80,13 @@
       "error": "HTTP Error 400: Bad Request"
     },
     "bastu": {
-      "upcoming_sessions": 496
+      "upcoming_sessions": 494
     },
     "hot-huts": {
       "upcoming_sessions": 250
     },
     "saunahaus-cape-town": {
-      "upcoming_sessions": 28
+      "upcoming_sessions": 27
     },
     "soma-sauna": {
       "upcoming_sessions": 28
