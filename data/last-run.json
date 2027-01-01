@@ -1,20 +1,20 @@
 {
-  "ran_at_utc": "2027-01-01T00:52:15Z",
+  "ran_at_utc": "2027-01-01T01:07:12Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 57
     },
     "tality-kitsilano": {
-      "upcoming_sessions": 62
-    },
-    "tality-shipyards": {
-      "upcoming_sessions": 65
-    },
-    "tality-kelowna": {
       "upcoming_sessions": 61
     },
+    "tality-shipyards": {
+      "upcoming_sessions": 64
+    },
+    "tality-kelowna": {
+      "upcoming_sessions": 59
+    },
     "tality-squamish": {
-      "upcoming_sessions": 60
+      "upcoming_sessions": 59
     },
     "tality-sherwood-park": {
       "upcoming_sessions": 46
@@ -32,7 +32,7 @@
       "upcoming_sessions": 83
     },
     "goodsauna": {
-      "upcoming_sessions": 20
+      "upcoming_sessions": 19
     },
     "reviva": {
       "upcoming_sessions": 38
