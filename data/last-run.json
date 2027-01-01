@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2027-01-01T04:52:14Z",
+  "ran_at_utc": "2027-01-01T05:07:24Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 57
@@ -8,13 +8,13 @@
       "upcoming_sessions": 58
     },
     "tality-shipyards": {
-      "upcoming_sessions": 62
+      "upcoming_sessions": 61
     },
     "tality-kelowna": {
       "upcoming_sessions": 56
     },
     "tality-squamish": {
-      "upcoming_sessions": 56
+      "upcoming_sessions": 55
     },
     "tality-sherwood-park": {
       "upcoming_sessions": 46
@@ -32,7 +32,7 @@
       "upcoming_sessions": 83
     },
     "goodsauna": {
-      "upcoming_sessions": 18
+      "upcoming_sessions": 17
     },
     "reviva": {
       "upcoming_sessions": 38
@@ -92,13 +92,13 @@
       "upcoming_sessions": 28
     },
     "rechill-asok": {
-      "upcoming_sessions": 48
+      "upcoming_sessions": 47
     },
     "rechill-thonglor": {
-      "upcoming_sessions": 48
+      "upcoming_sessions": 47
     },
     "longevity-labs": {
-      "upcoming_sessions": 28
+      "upcoming_sessions": 27
     },
     "summit-recovery-cebu": {
       "error": "HTTP Error 404: Not Found"
@@ -107,7 +107,7 @@
       "upcoming_sessions": 8
     },
     "madre-medellin": {
-      "upcoming_sessions": 84
+      "upcoming_sessions": 126
     }
   }
 }
