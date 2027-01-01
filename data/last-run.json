@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2027-01-01T03:52:13Z",
+  "ran_at_utc": "2027-01-01T04:06:41Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 57
@@ -11,10 +11,10 @@
       "upcoming_sessions": 62
     },
     "tality-kelowna": {
-      "upcoming_sessions": 57
+      "upcoming_sessions": 56
     },
     "tality-squamish": {
-      "upcoming_sessions": 57
+      "upcoming_sessions": 56
     },
     "tality-sherwood-park": {
       "upcoming_sessions": 46
@@ -44,7 +44,7 @@
       "upcoming_sessions": 144
     },
     "nrghaus": {
-      "upcoming_sessions": 68
+      "upcoming_sessions": 67
     },
     "sweattonic": {
       "upcoming_sessions": 297
