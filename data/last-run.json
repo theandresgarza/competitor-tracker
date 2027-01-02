@@ -1,5 +1,5 @@
 {
-  "ran_at_utc": "2027-01-02T07:52:14Z",
+  "ran_at_utc": "2027-01-02T08:07:20Z",
   "studios": {
     "tality-mount-pleasant": {
       "upcoming_sessions": 60
@@ -44,7 +44,7 @@
       "upcoming_sessions": 140
     },
     "nrghaus": {
-      "upcoming_sessions": 61
+      "error": "[Errno 104] Connection reset by peer"
     },
     "sweattonic": {
       "upcoming_sessions": 306
@@ -86,16 +86,16 @@
       "upcoming_sessions": 276
     },
     "saunahaus-cape-town": {
-      "upcoming_sessions": 39
+      "upcoming_sessions": 38
     },
     "soma-sauna": {
-      "upcoming_sessions": 30
+      "upcoming_sessions": 29
     },
     "rechill-asok": {
-      "upcoming_sessions": 45
+      "upcoming_sessions": 44
     },
     "rechill-thonglor": {
-      "upcoming_sessions": 45
+      "upcoming_sessions": 44
     },
     "longevity-labs": {
       "upcoming_sessions": 26
